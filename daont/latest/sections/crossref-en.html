@@ -19,6 +19,8 @@ This section provides details for each class and property defined by Digital Ass
   <li><a href="#CryptographicHardwareItem" title="https://w3id.org/daont#CryptographicHardwareItem">Cryptographic Hardware Item</a></li>
   <li><a href="#DPU" title="https://w3id.org/daont#DPU">D P U</a></li>
   <li><a href="#http://www.w3.org/ns/mls#Data" title="http://www.w3.org/ns/mls#Data">Data</a></li>
+  <li><a href="#DataRequirement" title="https://w3id.org/daont#DataRequirement">Data Requirement</a></li>
+  <li><a href="#http://www.w3.org/ns/dcat#DataService" title="http://www.w3.org/ns/dcat#DataService">Data Service</a></li>
   <li><a href="#http://www.w3.org/ns/dcat#Dataset" title="http://www.w3.org/ns/dcat#Dataset">Dataset</a></li>
   <li><a href="#Datasheet" title="https://w3id.org/daont#Datasheet">Datasheet</a></li>
   <li><a href="#DigitalAsset" title="https://w3id.org/daont#DigitalAsset">Digital Asset</a></li>
@@ -31,6 +33,7 @@ This section provides details for each class and property defined by Digital Ass
   <li><a href="#http://purl.org/dc/terms/FileFormat" title="http://purl.org/dc/terms/FileFormat">File Format</a></li>
   <li><a href="#Firmware" title="https://w3id.org/daont#Firmware">Firmware</a></li>
   <li><a href="#http://purl.org/dc/terms/Frequency" title="http://purl.org/dc/terms/Frequency">Frequency</a></li>
+  <li><a href="#GPU" title="https://w3id.org/daont#GPU">G P U</a></li>
   <li><a href="#HardwareFeature" title="https://w3id.org/daont#HardwareFeature">Hardware Feature</a></li>
   <li><a href="#http://w3id.org/devops-infra/hardware#HardwareItem" title="http://w3id.org/devops-infra/hardware#HardwareItem">Hardware Item</a></li>
   <li><a href="#HardwareModel" title="https://w3id.org/daont#HardwareModel">Hardware Model</a></li>
@@ -38,6 +41,7 @@ This section provides details for each class and property defined by Digital Ass
   <li><a href="#HardwareType" title="https://w3id.org/daont#HardwareType">Hardware Type</a></li>
   <li><a href="#HostInterface" title="https://w3id.org/daont#HostInterface">Host Interface</a></li>
   <li><a href="#http://www.w3.org/ns/mls#HyperParameter" title="http://www.w3.org/ns/mls#HyperParameter">Hyper Parameter</a></li>
+  <li><a href="#InputDataRequirement" title="https://w3id.org/daont#InputDataRequirement">Input Data Requirement</a></li>
   <li><a href="#Interface" title="https://w3id.org/daont#Interface">Interface</a></li>
   <li><a href="#InterfaceTechnology" title="https://w3id.org/daont#InterfaceTechnology">Interface Technology</a></li>
   <li><a href="#InterfaceTechnologyVersion" title="https://w3id.org/daont#InterfaceTechnologyVersion">Interface Technology Version</a></li>
@@ -57,6 +61,7 @@ This section provides details for each class and property defined by Digital Ass
   <li><a href="#http://purl.org/spar/fabio/OntologyDocument" title="http://purl.org/spar/fabio/OntologyDocument">Ontology Document</a></li>
   <li><a href="#OntologyLanguage" title="https://w3id.org/daont#OntologyLanguage">Ontology Language</a></li>
   <li><a href="#OperatingSystem" title="https://w3id.org/daont#OperatingSystem">Operating System</a></li>
+  <li><a href="#OutputDataRequirement" title="https://w3id.org/daont#OutputDataRequirement">Output Data Requirement</a></li>
   <li><a href="#PQCAccelerator" title="https://w3id.org/daont#PQCAccelerator">P Q C Accelerator</a></li>
   <li><a href="#PhysicalInterface" title="https://w3id.org/daont#PhysicalInterface">Physical Interface</a></li>
   <li><a href="#Port" title="https://w3id.org/daont#Port">Port</a></li>
@@ -71,6 +76,7 @@ This section provides details for each class and property defined by Digital Ass
   <li><a href="#Requirement" title="https://w3id.org/daont#Requirement">Requirement</a></li>
   <li><a href="#RequirementType" title="https://w3id.org/daont#RequirementType">Requirement Type</a></li>
   <li><a href="#http://w3id.org/devops-infra/core#Resource" title="http://w3id.org/devops-infra/core#Resource">Resource</a></li>
+  <li><a href="#http://www.w3.org/2000/01/rdf-schema#Resource" title="http://www.w3.org/2000/01/rdf-schema#Resource">Resource</a></li>
   <li><a href="#http://purl.org/dc/terms/RightsStatement" title="http://purl.org/dc/terms/RightsStatement">Rights Statement</a></li>
   <li><a href="#https://w3id.org/dpv#RiskLevel" title="https://w3id.org/dpv#RiskLevel">Risk Level</a></li>
   <li><a href="#http://www.w3.org/ns/mls#Run" title="http://www.w3.org/ns/mls#Run">Run</a></li>
@@ -91,6 +97,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="AIActRiskLevel">
   <h3>A I Act Risk Level<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#AIActRiskLevel</p>
+  <div class="comment">
+   <span class="markdown">This class represents an AI Act risk level.</span>
+  </div>
   <dl class="description">
    <dt>
     is in range of
@@ -133,6 +142,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="CPU">
   <h3>C P U<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#CPU</p>
+  <div class="comment">
+   <span class="markdown">This class represents a CPU.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -157,6 +169,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="CPUArchitecture">
   <h3>C P U Architecture<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#CPUArchitecture</p>
+  <div class="comment">
+   <span class="markdown">This class represents a CPU architecture.</span>
+  </div>
   <dl class="description">
    <dt>
     is in range of
@@ -169,6 +184,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="CPUFamily">
   <h3>C P U Family<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#CPUFamily</p>
+  <div class="comment">
+   <span class="markdown">This class represents a CPU family.</span>
+  </div>
   <dl class="description">
    <dt>
     is in range of
@@ -181,6 +199,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="ClassicalAlgorithm">
   <h3>Classical Algorithm<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#ClassicalAlgorithm</p>
+  <div class="comment">
+   <span class="markdown">This class represents a classical algorithm.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -193,18 +214,13 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="http://www.w3.org/2004/02/skos/core#Concept">
   <h3>Concept<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://www.w3.org/2004/02/skos/core#Concept</p>
-  <dl class="description">
-   <dt>
-    is in range of
-   </dt>
-   <dd>
-    <a href="#http://data.europa.eu/it6/classification" title="http://data.europa.eu/it6/classification">classification</a> <sup class="type-op" title="object property">op</sup>
-   </dd>
-  </dl>
  </div>
  <div class="entity" id="Connector">
   <h3>Connector<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#Connector</p>
+  <div class="comment">
+   <span class="markdown">This class represents a connector.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -229,6 +245,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="ConnectorType">
   <h3>Connector Type<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#ConnectorType</p>
+  <div class="comment">
+   <span class="markdown">This class represents a connector type.</span>
+  </div>
   <dl class="description">
    <dt>
     is in range of
@@ -241,6 +260,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="CryptographicAlgorithm">
   <h3>Cryptographic Algorithm<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#CryptographicAlgorithm</p>
+  <div class="comment">
+   <span class="markdown">This class represents a cryptographic algorithm.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -259,6 +281,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="CryptographicHardwareItem">
   <h3>Cryptographic Hardware Item<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#CryptographicHardwareItem</p>
+  <div class="comment">
+   <span class="markdown">This class represents a cryptographic hardware item.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -283,6 +308,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="DPU">
   <h3>D P U<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#DPU</p>
+  <div class="comment">
+   <span class="markdown">This class represents a DPU.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -296,6 +324,37 @@ This section provides details for each class and property defined by Digital Ass
   <h3>Data<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://www.w3.org/ns/mls#Data</p>
  </div>
+ <div class="entity" id="DataRequirement">
+  <h3>Data Requirement<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/daont#DataRequirement</p>
+  <div class="comment">
+   <span class="markdown">This class represents a data requirement.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#Requirement" title="https://w3id.org/daont#Requirement">Requirement</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    has sub-classes
+   </dt>
+   <dd>
+    <a href="#InputDataRequirement" title="https://w3id.org/daont#InputDataRequirement">Input Data Requirement</a> <sup class="type-c" title="class">c</sup>, <a href="#OutputDataRequirement" title="https://w3id.org/daont#OutputDataRequirement">Output Data Requirement</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+   <dt>
+    is in domain of
+   </dt>
+   <dd>
+    <a href="#requiredMediaTypeOrExtent" title="https://w3id.org/daont#requiredMediaTypeOrExtent">required media type or extent</a> <sup class="type-op" title="object property">op</sup>, <a href="#requiredStandard" title="https://w3id.org/daont#requiredStandard">required standard</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+  </dl>
+ </div>
+ <div class="entity" id="http://www.w3.org/ns/dcat#DataService">
+  <h3>Data Service<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.w3.org/ns/dcat#DataService</p>
+ </div>
  <div class="entity" id="http://www.w3.org/ns/dcat#Dataset">
   <h3>Dataset<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://www.w3.org/ns/dcat#Dataset</p>
@@ -303,6 +362,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="Datasheet">
   <h3>Datasheet<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#Datasheet</p>
+  <div class="comment">
+   <span class="markdown">This class represents a datasheet.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -321,6 +383,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="DigitalAsset">
   <h3>Digital Asset<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#DigitalAsset</p>
+  <div class="comment">
+   <span class="markdown">This class represents a digital asset.</span>
+  </div>
  </div>
  <div class="entity" id="http://www.w3.org/ns/dcat#Distribution">
   <h3>Distribution<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
@@ -337,6 +402,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="Documentation">
   <h3>Documentation<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#Documentation</p>
+  <div class="comment">
+   <span class="markdown">This class represents documentation.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -361,6 +429,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="Driver">
   <h3>Driver<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#Driver</p>
+  <div class="comment">
+   <span class="markdown">This class represents a driver.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -379,6 +450,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="EdgeNode">
   <h3>Edge Node<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#EdgeNode</p>
+  <div class="comment">
+   <span class="markdown">This class represents an edge node.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -403,6 +477,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="Firmware">
   <h3>Firmware<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#Firmware</p>
+  <div class="comment">
+   <span class="markdown">This class represents firmware.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -422,9 +499,27 @@ This section provides details for each class and property defined by Digital Ass
   <h3>Frequency<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://purl.org/dc/terms/Frequency</p>
  </div>
+ <div class="entity" id="GPU">
+  <h3>G P U<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/daont#GPU</p>
+  <div class="comment">
+   <span class="markdown">This class represents a GPU.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    is in range of
+   </dt>
+   <dd>
+    <a href="#hasGPU" title="https://w3id.org/daont#hasGPU">has g p u</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+  </dl>
+ </div>
  <div class="entity" id="HardwareFeature">
   <h3>Hardware Feature<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#HardwareFeature</p>
+  <div class="comment">
+   <span class="markdown">This class represents a hardware feature.</span>
+  </div>
   <dl class="description">
    <dt>
     is in domain of
@@ -454,19 +549,22 @@ This section provides details for each class and property defined by Digital Ass
     is in domain of
    </dt>
    <dd>
-    <a href="#exposesAPI" title="https://w3id.org/daont#exposesAPI">exposes a p i</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasCPU" title="https://w3id.org/daont#hasCPU">has c p u</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasDatasheet" title="https://w3id.org/daont#hasDatasheet">has datasheet</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasDriver" title="https://w3id.org/daont#hasDriver">has driver</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasFirmware" title="https://w3id.org/daont#hasFirmware">has firmware</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasFirmwareVersion" title="https://w3id.org/daont#hasFirmwareVersion">has firmware version</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasHardwareModel" title="https://w3id.org/daont#hasHardwareModel">has hardware model</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasInterface" title="https://w3id.org/daont#hasInterface">has interface</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasMaximumPowerConsumption" title="https://w3id.org/daont#hasMaximumPowerConsumption">has maximum power consumption</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasRAM" title="https://w3id.org/daont#hasRAM">has r a m</a> <sup class="type-op" title="object property">op</sup>, <a href="#isTransportable" title="https://w3id.org/daont#isTransportable">is transportable</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#providesFeature" title="https://w3id.org/daont#providesFeature">provides feature</a> <sup class="type-op" title="object property">op</sup>, <a href="#supportsAlgorithm" title="https://w3id.org/daont#supportsAlgorithm">supports algorithm</a> <sup class="type-op" title="object property">op</sup>, <a href="#supportsInterfaceTechnology" title="https://w3id.org/daont#supportsInterfaceTechnology">supports interface technology</a> <sup class="type-op" title="object property">op</sup>
+    <a href="#connectedToHardwareItem" title="https://w3id.org/daont#connectedToHardwareItem">connected to hardware item</a> <sup class="type-op" title="object property">op</sup>, <a href="#exposesAPI" title="https://w3id.org/daont#exposesAPI">exposes a p i</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasCPU" title="https://w3id.org/daont#hasCPU">has c p u</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasDatasheet" title="https://w3id.org/daont#hasDatasheet">has datasheet</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasDriver" title="https://w3id.org/daont#hasDriver">has driver</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasDriverVersion" title="https://w3id.org/daont#hasDriverVersion">has driver version</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasFirmware" title="https://w3id.org/daont#hasFirmware">has firmware</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasFirmwareVersion" title="https://w3id.org/daont#hasFirmwareVersion">has firmware version</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasGPU" title="https://w3id.org/daont#hasGPU">has g p u</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasHardwareItem" title="https://w3id.org/daont#hasHardwareItem">has hardware item</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasHardwareModel" title="https://w3id.org/daont#hasHardwareModel">has hardware model</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasInterface" title="https://w3id.org/daont#hasInterface">has interface</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasMaximumPowerConsumption" title="https://w3id.org/daont#hasMaximumPowerConsumption">has maximum power consumption</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasRAM" title="https://w3id.org/daont#hasRAM">has r a m</a> <sup class="type-op" title="object property">op</sup>, <a href="#isTransportable" title="https://w3id.org/daont#isTransportable">is transportable</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#providesFeature" title="https://w3id.org/daont#providesFeature">provides feature</a> <sup class="type-op" title="object property">op</sup>, <a href="#supportsAlgorithm" title="https://w3id.org/daont#supportsAlgorithm">supports algorithm</a> <sup class="type-op" title="object property">op</sup>, <a href="#supportsInterfaceTechnology" title="https://w3id.org/daont#supportsInterfaceTechnology">supports interface technology</a> <sup class="type-op" title="object property">op</sup>
    </dd>
    <dt>
     is in range of
    </dt>
    <dd>
-    <a href="#requiredHardware" title="https://w3id.org/daont#requiredHardware">required hardware</a> <sup class="type-op" title="object property">op</sup>
+    <a href="#connectedToHardwareItem" title="https://w3id.org/daont#connectedToHardwareItem">connected to hardware item</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasHardwareItem" title="https://w3id.org/daont#hasHardwareItem">has hardware item</a> <sup class="type-op" title="object property">op</sup>, <a href="#requiredHardware" title="https://w3id.org/daont#requiredHardware">required hardware</a> <sup class="type-op" title="object property">op</sup>
    </dd>
   </dl>
  </div>
  <div class="entity" id="HardwareModel">
   <h3>Hardware Model<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#HardwareModel</p>
+  <div class="comment">
+   <span class="markdown">This class represents a hardware model.</span>
+  </div>
   <dl class="description">
    <dt>
     is in range of
@@ -479,6 +577,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="HardwareRequirement">
   <h3>Hardware Requirement<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#HardwareRequirement</p>
+  <div class="comment">
+   <span class="markdown">This class represents a hardware requirement.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -497,6 +598,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="HardwareType">
   <h3>Hardware Type<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#HardwareType</p>
+  <div class="comment">
+   <span class="markdown">This class represents a hardware type.</span>
+  </div>
   <dl class="description">
    <dt>
     is in range of
@@ -509,6 +613,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="HostInterface">
   <h3>Host Interface<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#HostInterface</p>
+  <div class="comment">
+   <span class="markdown">This class represents a host interface.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -536,9 +643,27 @@ This section provides details for each class and property defined by Digital Ass
    </dd>
   </dl>
  </div>
+ <div class="entity" id="InputDataRequirement">
+  <h3>Input Data Requirement<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/daont#InputDataRequirement</p>
+  <div class="comment">
+   <span class="markdown">This class represents an input data requirement.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#DataRequirement" title="https://w3id.org/daont#DataRequirement">Data Requirement</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
  <div class="entity" id="Interface">
   <h3>Interface<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#Interface</p>
+  <div class="comment">
+   <span class="markdown">This class represents an interface.</span>
+  </div>
   <dl class="description">
    <dt>
     has sub-classes
@@ -563,6 +688,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="InterfaceTechnology">
   <h3>Interface Technology<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#InterfaceTechnology</p>
+  <div class="comment">
+   <span class="markdown">This class represents an interface technology.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -587,6 +715,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="InterfaceTechnologyVersion">
   <h3>Interface Technology Version<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#InterfaceTechnologyVersion</p>
+  <div class="comment">
+   <span class="markdown">This class represents an interface technology version.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -617,24 +748,18 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="http://purl.org/dc/terms/MediaTypeOrExtent">
   <h3>Media Type Or Extent<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://purl.org/dc/terms/MediaTypeOrExtent</p>
- </div>
- <div class="entity" id="http://data.europa.eu/it6/Modality">
-  <h3>Modality<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
-  <p><strong>IRI:</strong> http://data.europa.eu/it6/Modality</p>
   <dl class="description">
-   <dt>
-    is in domain of
-   </dt>
-   <dd>
-    <a href="#http://data.europa.eu/it6/classification" title="http://data.europa.eu/it6/classification">classification</a> <sup class="type-op" title="object property">op</sup>
-   </dd>
    <dt>
     is in range of
    </dt>
    <dd>
-    <a href="#http://data.europa.eu/it6/hasInputModality" title="http://data.europa.eu/it6/hasInputModality">has input modality</a> <sup class="type-op" title="object property">op</sup>, <a href="#http://data.europa.eu/it6/hasOutputModality" title="http://data.europa.eu/it6/hasOutputModality">has output modality</a> <sup class="type-op" title="object property">op</sup>
+    <a href="#hasOutputMediaTypeOrExtent" title="https://w3id.org/daont#hasOutputMediaTypeOrExtent">has output media type or extent</a> <sup class="type-op" title="object property">op</sup>, <a href="#requiredMediaTypeOrExtent" title="https://w3id.org/daont#requiredMediaTypeOrExtent">required media type or extent</a> <sup class="type-op" title="object property">op</sup>
    </dd>
   </dl>
+ </div>
+ <div class="entity" id="http://data.europa.eu/it6/Modality">
+  <h3>Modality<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://data.europa.eu/it6/Modality</p>
  </div>
  <div class="entity" id="http://www.w3.org/ns/mls#Model">
   <h3>Model<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
@@ -644,13 +769,16 @@ This section provides details for each class and property defined by Digital Ass
     is in domain of
    </dt>
    <dd>
-    <a href="#compliesWithAIAct" title="https://w3id.org/daont#compliesWithAIAct">complies with a i act</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#http://data.europa.eu/it6/hasInputModality" title="http://data.europa.eu/it6/hasInputModality">has input modality</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasModelCard" title="https://w3id.org/daont#hasModelCard">has model card</a> <sup class="type-op" title="object property">op</sup>, <a href="#http://data.europa.eu/it6/hasOutputModality" title="http://data.europa.eu/it6/hasOutputModality">has output modality</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasRequirement" title="https://w3id.org/daont#hasRequirement">has requirement</a> <sup class="type-op" title="object property">op</sup>, <a href="#isAssociatedWithAIActRiskLevel" title="https://w3id.org/daont#isAssociatedWithAIActRiskLevel">is associated with a i act risk level</a> <sup class="type-op" title="object property">op</sup>, <a href="#isIntendedForEdgeExecution" title="https://w3id.org/daont#isIntendedForEdgeExecution">is intended for edge execution</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#isMemberOfModelFamily" title="https://w3id.org/daont#isMemberOfModelFamily">is member of model family</a> <sup class="type-op" title="object property">op</sup>, <a href="#isTypicallyConfiguredWith" title="https://w3id.org/daont#isTypicallyConfiguredWith">is typically configured with</a> <sup class="type-op" title="object property">op</sup>
+    <a href="#compliesWithAIAct" title="https://w3id.org/daont#compliesWithAIAct">complies with a i act</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#hasModelCard" title="https://w3id.org/daont#hasModelCard">has model card</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasRequirement" title="https://w3id.org/daont#hasRequirement">has requirement</a> <sup class="type-op" title="object property">op</sup>, <a href="#isAssociatedWithAIActRiskLevel" title="https://w3id.org/daont#isAssociatedWithAIActRiskLevel">is associated with a i act risk level</a> <sup class="type-op" title="object property">op</sup>, <a href="#isIntendedForEdgeExecution" title="https://w3id.org/daont#isIntendedForEdgeExecution">is intended for edge execution</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#isMemberOfModelFamily" title="https://w3id.org/daont#isMemberOfModelFamily">is member of model family</a> <sup class="type-op" title="object property">op</sup>, <a href="#isTypicallyConfiguredWith" title="https://w3id.org/daont#isTypicallyConfiguredWith">is typically configured with</a> <sup class="type-op" title="object property">op</sup>
    </dd>
   </dl>
  </div>
  <div class="entity" id="ModelCard">
   <h3>Model Card<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#ModelCard</p>
+  <div class="comment">
+   <span class="markdown">This class represents a model card.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -673,6 +801,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="ModelFamily">
   <h3>Model Family<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#ModelFamily</p>
+  <div class="comment">
+   <span class="markdown">This class represents a model family.</span>
+  </div>
   <dl class="description">
    <dt>
     is in range of
@@ -685,10 +816,16 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="ModelWeights">
   <h3>Model Weights<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#ModelWeights</p>
+  <div class="comment">
+   <span class="markdown">This class represents model weights.</span>
+  </div>
  </div>
  <div class="entity" id="NetworkingConfiguration">
   <h3>Networking Configuration<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#NetworkingConfiguration</p>
+  <div class="comment">
+   <span class="markdown">This class represents a networking configuration.</span>
+  </div>
   <dl class="description">
    <dt>
     is in domain of
@@ -707,6 +844,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="NetworkingInterface">
   <h3>Networking Interface<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#NetworkingInterface</p>
+  <div class="comment">
+   <span class="markdown">This class represents a networking interface.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -741,6 +881,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="OntologyLanguage">
   <h3>Ontology Language<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#OntologyLanguage</p>
+  <div class="comment">
+   <span class="markdown">This class represents an ontology language.</span>
+  </div>
   <dl class="description">
    <dt>
     is in range of
@@ -759,6 +902,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="OperatingSystem">
   <h3>Operating System<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#OperatingSystem</p>
+  <div class="comment">
+   <span class="markdown">This class represents an operating system.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -768,9 +914,27 @@ This section provides details for each class and property defined by Digital Ass
    </dd>
   </dl>
  </div>
+ <div class="entity" id="OutputDataRequirement">
+  <h3>Output Data Requirement<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/daont#OutputDataRequirement</p>
+  <div class="comment">
+   <span class="markdown">This class represents an output data requirement.</span>
+  </div>
+  <dl class="description">
+   <dt>
+    has super-classes
+   </dt>
+   <dd>
+    <a href="#DataRequirement" title="https://w3id.org/daont#DataRequirement">Data Requirement</a> <sup class="type-c" title="class">c</sup>
+   </dd>
+  </dl>
+ </div>
  <div class="entity" id="PQCAccelerator">
   <h3>P Q C Accelerator<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#PQCAccelerator</p>
+  <div class="comment">
+   <span class="markdown">This class represents a post-quantum cryptography accelerator.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -783,6 +947,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="PhysicalInterface">
   <h3>Physical Interface<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#PhysicalInterface</p>
+  <div class="comment">
+   <span class="markdown">This class represents a physical interface.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -799,6 +966,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="Port">
   <h3>Port<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#Port</p>
+  <div class="comment">
+   <span class="markdown">This class represents a port.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -823,6 +993,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="PostQuantumCryptographicAlgorithm">
   <h3>Post Quantum Cryptographic Algorithm<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#PostQuantumCryptographicAlgorithm</p>
+  <div class="comment">
+   <span class="markdown">This class represents a post-quantum cryptographic algorithm.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -859,6 +1032,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="Protocol">
   <h3>Protocol<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#Protocol</p>
+  <div class="comment">
+   <span class="markdown">This class represents a protocol.</span>
+  </div>
   <dl class="description">
    <dt>
     is in domain of
@@ -889,6 +1065,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="QuantumResistantSecureElement">
   <h3>Quantum Resistant Secure Element<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#QuantumResistantSecureElement</p>
+  <div class="comment">
+   <span class="markdown">This class represents a quantum-resistant secure element.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -901,6 +1080,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="RAM">
   <h3>R A M<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#RAM</p>
+  <div class="comment">
+   <span class="markdown">This class represents RAM.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -925,6 +1107,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="RAMTechnology">
   <h3>R A M Technology<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#RAMTechnology</p>
+  <div class="comment">
+   <span class="markdown">This class represents a RAM technology.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -943,12 +1128,15 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="Requirement">
   <h3>Requirement<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#Requirement</p>
+  <div class="comment">
+   <span class="markdown">This class represents a requirement.</span>
+  </div>
   <dl class="description">
    <dt>
     has sub-classes
    </dt>
    <dd>
-    <a href="#HardwareRequirement" title="https://w3id.org/daont#HardwareRequirement">Hardware Requirement</a> <sup class="type-c" title="class">c</sup>, <a href="#SoftwareRequirement" title="https://w3id.org/daont#SoftwareRequirement">Software Requirement</a> <sup class="type-c" title="class">c</sup>
+    <a href="#DataRequirement" title="https://w3id.org/daont#DataRequirement">Data Requirement</a> <sup class="type-c" title="class">c</sup>, <a href="#HardwareRequirement" title="https://w3id.org/daont#HardwareRequirement">Hardware Requirement</a> <sup class="type-c" title="class">c</sup>, <a href="#SoftwareRequirement" title="https://w3id.org/daont#SoftwareRequirement">Software Requirement</a> <sup class="type-c" title="class">c</sup>
    </dd>
    <dt>
     is in domain of
@@ -961,6 +1149,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="RequirementType">
   <h3>Requirement Type<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#RequirementType</p>
+  <div class="comment">
+   <span class="markdown">This class represents a requirement type.</span>
+  </div>
   <dl class="description">
    <dt>
     is in range of
@@ -988,6 +1179,10 @@ This section provides details for each class and property defined by Digital Ass
    </dd>
   </dl>
  </div>
+ <div class="entity" id="http://www.w3.org/2000/01/rdf-schema#Resource">
+  <h3>Resource<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.w3.org/2000/01/rdf-schema#Resource</p>
+ </div>
  <div class="entity" id="http://purl.org/dc/terms/RightsStatement">
   <h3>Rights Statement<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://purl.org/dc/terms/RightsStatement</p>
@@ -1011,6 +1206,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="SignatureAlgorithm">
   <h3>Signature Algorithm<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#SignatureAlgorithm</p>
+  <div class="comment">
+   <span class="markdown">This class represents a signature algorithm.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -1034,7 +1232,7 @@ This section provides details for each class and property defined by Digital Ass
     is in domain of
    </dt>
    <dd>
-    <a href="#compliesWithGDPR" title="https://w3id.org/daont#compliesWithGDPR">complies with g d p r</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#exposesAPI" title="https://w3id.org/daont#exposesAPI">exposes a p i</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasRequirement" title="https://w3id.org/daont#hasRequirement">has requirement</a> <sup class="type-op" title="object property">op</sup>, <a href="#implementsProtocol" title="https://w3id.org/daont#implementsProtocol">implements protocol</a> <sup class="type-op" title="object property">op</sup>, <a href="#isAssociatedWithGDPRRiskLevel" title="https://w3id.org/daont#isAssociatedWithGDPRRiskLevel">is associated with g d p r risk level</a> <sup class="type-op" title="object property">op</sup>, <a href="#isWrittenInProgrammingLanguage" title="https://w3id.org/daont#isWrittenInProgrammingLanguage">is written in programming language</a> <sup class="type-op" title="object property">op</sup>, <a href="#providesFeature" title="https://w3id.org/daont#providesFeature">provides feature</a> <sup class="type-op" title="object property">op</sup>, <a href="#supportsAlgorithm" title="https://w3id.org/daont#supportsAlgorithm">supports algorithm</a> <sup class="type-op" title="object property">op</sup>
+    <a href="#compliesWithGDPR" title="https://w3id.org/daont#compliesWithGDPR">complies with g d p r</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#exposesAPI" title="https://w3id.org/daont#exposesAPI">exposes a p i</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasOutputMediaTypeOrExtent" title="https://w3id.org/daont#hasOutputMediaTypeOrExtent">has output media type or extent</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasOutputStandard" title="https://w3id.org/daont#hasOutputStandard">has output standard</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasRequirement" title="https://w3id.org/daont#hasRequirement">has requirement</a> <sup class="type-op" title="object property">op</sup>, <a href="#implementsProtocol" title="https://w3id.org/daont#implementsProtocol">implements protocol</a> <sup class="type-op" title="object property">op</sup>, <a href="#isAssociatedWithGDPRRiskLevel" title="https://w3id.org/daont#isAssociatedWithGDPRRiskLevel">is associated with g d p r risk level</a> <sup class="type-op" title="object property">op</sup>, <a href="#isWrittenInProgrammingLanguage" title="https://w3id.org/daont#isWrittenInProgrammingLanguage">is written in programming language</a> <sup class="type-op" title="object property">op</sup>, <a href="#openSource" title="https://w3id.org/daont#openSource">open source</a> <sup class="type-dp" title="data property">dp</sup>, <a href="#providesFeature" title="https://w3id.org/daont#providesFeature">provides feature</a> <sup class="type-op" title="object property">op</sup>, <a href="#supportsAlgorithm" title="https://w3id.org/daont#supportsAlgorithm">supports algorithm</a> <sup class="type-op" title="object property">op</sup>
    </dd>
    <dt>
     is in range of
@@ -1047,6 +1245,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="SoftwareBillOfMaterials">
   <h3>Software Bill Of Materials<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#SoftwareBillOfMaterials</p>
+  <div class="comment">
+   <span class="markdown">This class represents a software bill of materials.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -1063,10 +1264,16 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="SoftwareFeature">
   <h3>Software Feature<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#SoftwareFeature</p>
+  <div class="comment">
+   <span class="markdown">This class represents a software feature.</span>
+  </div>
  </div>
  <div class="entity" id="SoftwareRequirement">
   <h3>Software Requirement<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#SoftwareRequirement</p>
+  <div class="comment">
+   <span class="markdown">This class represents a software requirement.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -1085,6 +1292,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="SoftwareType">
   <h3>Software Type<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#SoftwareType</p>
+  <div class="comment">
+   <span class="markdown">This class represents a software type.</span>
+  </div>
   <dl class="description">
    <dt>
     is in range of
@@ -1108,17 +1318,28 @@ This section provides details for each class and property defined by Digital Ass
     is in range of
    </dt>
    <dd>
-    <a href="#hasFirmwareVersion" title="https://w3id.org/daont#hasFirmwareVersion">has firmware version</a> <sup class="type-op" title="object property">op</sup>, <a href="#requiresMinimumFirmwareVersion" title="https://w3id.org/daont#requiresMinimumFirmwareVersion">requires minimum firmware version</a> <sup class="type-op" title="object property">op</sup>, <a href="#usesDriverVersion" title="https://w3id.org/daont#usesDriverVersion">uses driver version</a> <sup class="type-op" title="object property">op</sup>, <a href="#usesFirmwareVersion" title="https://w3id.org/daont#usesFirmwareVersion">uses firmware version</a> <sup class="type-op" title="object property">op</sup>
+    <a href="#hasDriverVersion" title="https://w3id.org/daont#hasDriverVersion">has driver version</a> <sup class="type-op" title="object property">op</sup>, <a href="#hasFirmwareVersion" title="https://w3id.org/daont#hasFirmwareVersion">has firmware version</a> <sup class="type-op" title="object property">op</sup>, <a href="#requiresMinimumFirmwareVersion" title="https://w3id.org/daont#requiresMinimumFirmwareVersion">requires minimum firmware version</a> <sup class="type-op" title="object property">op</sup>, <a href="#usesDriverVersion" title="https://w3id.org/daont#usesDriverVersion">uses driver version</a> <sup class="type-op" title="object property">op</sup>, <a href="#usesFirmwareVersion" title="https://w3id.org/daont#usesFirmwareVersion">uses firmware version</a> <sup class="type-op" title="object property">op</sup>
    </dd>
   </dl>
  </div>
  <div class="entity" id="http://purl.org/dc/terms/Standard">
   <h3>Standard<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://purl.org/dc/terms/Standard</p>
+  <dl class="description">
+   <dt>
+    is in range of
+   </dt>
+   <dd>
+    <a href="#hasOutputStandard" title="https://w3id.org/daont#hasOutputStandard">has output standard</a> <sup class="type-op" title="object property">op</sup>, <a href="#requiredStandard" title="https://w3id.org/daont#requiredStandard">required standard</a> <sup class="type-op" title="object property">op</sup>
+   </dd>
+  </dl>
  </div>
  <div class="entity" id="Technology">
   <h3>Technology<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#Technology</p>
+  <div class="comment">
+   <span class="markdown">This class represents a technology.</span>
+  </div>
   <dl class="description">
    <dt>
     has sub-classes
@@ -1137,6 +1358,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="TechnologyVersion">
   <h3>Technology Version<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#TechnologyVersion</p>
+  <div class="comment">
+   <span class="markdown">This class represents a technology version.</span>
+  </div>
   <dl class="description">
    <dt>
     has sub-classes
@@ -1179,6 +1403,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="VirtualInterface">
   <h3>Virtual Interface<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#VirtualInterface</p>
+  <div class="comment">
+   <span class="markdown">This class represents a virtual interface.</span>
+  </div>
   <dl class="description">
    <dt>
     has super-classes
@@ -1198,7 +1425,10 @@ This section provides details for each class and property defined by Digital Ass
   <li><a href="#belongsToCPUFamily" title="https://w3id.org/daont#belongsToCPUFamily">belongs to c p u family</a></li>
   <li><a href="#http://data.europa.eu/it6/classification" title="http://data.europa.eu/it6/classification">classification</a></li>
   <li><a href="#http://purl.org/dc/terms/conformsTo" title="http://purl.org/dc/terms/conformsTo">conforms to</a></li>
+  <li><a href="#connectedToHardwareItem" title="https://w3id.org/daont#connectedToHardwareItem">connected to hardware item</a></li>
   <li><a href="#http://www.w3.org/ns/dcat#distribution" title="http://www.w3.org/ns/dcat#distribution">distribution</a></li>
+  <li><a href="#http://www.w3.org/ns/dcat#endpointDescription" title="http://www.w3.org/ns/dcat#endpointDescription">endpoint description</a></li>
+  <li><a href="#http://www.w3.org/ns/dcat#endpointURL" title="http://www.w3.org/ns/dcat#endpointURL">endpoint u r l</a></li>
   <li><a href="#exposesAPI" title="https://w3id.org/daont#exposesAPI">exposes a p i</a></li>
   <li><a href="#http://purl.org/dc/terms/format" title="http://purl.org/dc/terms/format">format</a></li>
   <li><a href="#hasBitrate" title="https://w3id.org/daont#hasBitrate">has bitrate</a></li>
@@ -1209,8 +1439,11 @@ This section provides details for each class and property defined by Digital Ass
   <li><a href="#hasDatasheet" title="https://w3id.org/daont#hasDatasheet">has datasheet</a></li>
   <li><a href="#hasDocumentation" title="https://w3id.org/daont#hasDocumentation">has documentation</a></li>
   <li><a href="#hasDriver" title="https://w3id.org/daont#hasDriver">has driver</a></li>
+  <li><a href="#hasDriverVersion" title="https://w3id.org/daont#hasDriverVersion">has driver version</a></li>
   <li><a href="#hasFirmware" title="https://w3id.org/daont#hasFirmware">has firmware</a></li>
   <li><a href="#hasFirmwareVersion" title="https://w3id.org/daont#hasFirmwareVersion">has firmware version</a></li>
+  <li><a href="#hasGPU" title="https://w3id.org/daont#hasGPU">has g p u</a></li>
+  <li><a href="#hasHardwareItem" title="https://w3id.org/daont#hasHardwareItem">has hardware item</a></li>
   <li><a href="#hasHardwareModel" title="https://w3id.org/daont#hasHardwareModel">has hardware model</a></li>
   <li><a href="#http://www.w3.org/ns/mls#hasInput" title="http://www.w3.org/ns/mls#hasInput">has input</a></li>
   <li><a href="#http://data.europa.eu/it6/hasInputModality" title="http://data.europa.eu/it6/hasInputModality">has input modality</a></li>
@@ -1221,7 +1454,9 @@ This section provides details for each class and property defined by Digital Ass
   <li><a href="#hasNetworkingConfiguration" title="https://w3id.org/daont#hasNetworkingConfiguration">has networking configuration</a></li>
   <li><a href="#hasOntologyLanguage" title="https://w3id.org/daont#hasOntologyLanguage">has ontology language</a></li>
   <li><a href="#http://www.w3.org/ns/mls#hasOutput" title="http://www.w3.org/ns/mls#hasOutput">has output</a></li>
+  <li><a href="#hasOutputMediaTypeOrExtent" title="https://w3id.org/daont#hasOutputMediaTypeOrExtent">has output media type or extent</a></li>
   <li><a href="#http://data.europa.eu/it6/hasOutputModality" title="http://data.europa.eu/it6/hasOutputModality">has output modality</a></li>
+  <li><a href="#hasOutputStandard" title="https://w3id.org/daont#hasOutputStandard">has output standard</a></li>
   <li><a href="#hasRAM" title="https://w3id.org/daont#hasRAM">has r a m</a></li>
   <li><a href="#hasRAMSize" title="https://w3id.org/daont#hasRAMSize">has r a m size</a></li>
   <li><a href="#hasRAMTechnology" title="https://w3id.org/daont#hasRAMTechnology">has r a m technology</a></li>
@@ -1245,7 +1480,9 @@ This section provides details for each class and property defined by Digital Ass
   <li><a href="#referencesConnector" title="https://w3id.org/daont#referencesConnector">references connector</a></li>
   <li><a href="#referencesPort" title="https://w3id.org/daont#referencesPort">references port</a></li>
   <li><a href="#requiredHardware" title="https://w3id.org/daont#requiredHardware">required hardware</a></li>
+  <li><a href="#requiredMediaTypeOrExtent" title="https://w3id.org/daont#requiredMediaTypeOrExtent">required media type or extent</a></li>
   <li><a href="#requiredSoftware" title="https://w3id.org/daont#requiredSoftware">required software</a></li>
+  <li><a href="#requiredStandard" title="https://w3id.org/daont#requiredStandard">required standard</a></li>
   <li><a href="#http://purl.org/dc/terms/requires" title="http://purl.org/dc/terms/requires">requires</a></li>
   <li><a href="#requiresMaximumValue" title="https://w3id.org/daont#requiresMaximumValue">requires maximum value</a></li>
   <li><a href="#requiresMinimumFirmwareVersion" title="https://w3id.org/daont#requiresMinimumFirmwareVersion">requires minimum firmware version</a></li>
@@ -1279,6 +1516,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="appliesToHardwareType">
   <h3>applies to hardware type<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#appliesToHardwareType</p>
+  <div class="comment">
+   <span class="markdown">This property links a requirement to a hardware type.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1299,6 +1539,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="appliesToProperty">
   <h3>applies to property<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#appliesToProperty</p>
+  <div class="comment">
+   <span class="markdown">This property links a requirement to a property.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1319,6 +1562,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="appliesToSoftwareType">
   <h3>applies to software type<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#appliesToSoftwareType</p>
+  <div class="comment">
+   <span class="markdown">This property links a requirement to a software type.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1339,6 +1585,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="belongsToCPUFamily">
   <h3>belongs to c p u family<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#belongsToCPUFamily</p>
+  <div class="comment">
+   <span class="markdown">This property links a CPU to a CPU family.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1359,34 +1608,52 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="http://data.europa.eu/it6/classification">
   <h3>classification<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://data.europa.eu/it6/classification</p>
+ </div>
+ <div class="entity" id="http://purl.org/dc/terms/conformsTo">
+  <h3>conforms to<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://purl.org/dc/terms/conformsTo</p>
+ </div>
+ <div class="entity" id="connectedToHardwareItem">
+  <h3>connected to hardware item<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/daont#connectedToHardwareItem</p>
+  <div class="comment">
+   <span class="markdown">This property links a hardware item to a hardware item.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
      has domain
     </dt>
     <dd>
-     <a href="#http://data.europa.eu/it6/Modality" title="http://data.europa.eu/it6/Modality">Modality</a> <sup class="type-c" title="class">c</sup>
+     <a href="#http://w3id.org/devops-infra/hardware#HardwareItem" title="http://w3id.org/devops-infra/hardware#HardwareItem">Hardware Item</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
     </dt>
     <dd>
-     <a href="#http://www.w3.org/2004/02/skos/core#Concept" title="http://www.w3.org/2004/02/skos/core#Concept">Concept</a> <sup class="type-c" title="class">c</sup>
+     <a href="#http://w3id.org/devops-infra/hardware#HardwareItem" title="http://w3id.org/devops-infra/hardware#HardwareItem">Hardware Item</a> <sup class="type-c" title="class">c</sup>
     </dd>
    </dl>
   </div>
- </div>
- <div class="entity" id="http://purl.org/dc/terms/conformsTo">
-  <h3>conforms to<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
-  <p><strong>IRI:</strong> http://purl.org/dc/terms/conformsTo</p>
  </div>
  <div class="entity" id="http://www.w3.org/ns/dcat#distribution">
   <h3>distribution<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://www.w3.org/ns/dcat#distribution</p>
  </div>
+ <div class="entity" id="http://www.w3.org/ns/dcat#endpointDescription">
+  <h3>endpoint description<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.w3.org/ns/dcat#endpointDescription</p>
+ </div>
+ <div class="entity" id="http://www.w3.org/ns/dcat#endpointURL">
+  <h3>endpoint u r l<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://www.w3.org/ns/dcat#endpointURL</p>
+ </div>
  <div class="entity" id="exposesAPI">
   <h3>exposes a p i<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#exposesAPI</p>
+  <div class="comment">
+   <span class="markdown">This property represents an API exposed by software or a hardware item.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1405,6 +1672,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="hasBitrate">
   <h3>has bitrate<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#hasBitrate</p>
+  <div class="comment">
+   <span class="markdown">This property links a port to a quantity value.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1425,6 +1695,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="hasByteSize">
   <h3>has byte size<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#hasByteSize</p>
+  <div class="comment">
+   <span class="markdown">This property links a distribution to a quantity value.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1445,6 +1718,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="hasCPU">
   <h3>has c p u<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#hasCPU</p>
+  <div class="comment">
+   <span class="markdown">This property links a hardware item to a CPU.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1465,6 +1741,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="hasCPUArchitecture">
   <h3>has c p u architecture<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#hasCPUArchitecture</p>
+  <div class="comment">
+   <span class="markdown">This property links a CPU to a CPU architecture.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1485,6 +1764,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="hasConnectorType">
   <h3>has connector type<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#hasConnectorType</p>
+  <div class="comment">
+   <span class="markdown">This property links a connector to a connector type.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1505,6 +1787,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="hasDatasheet">
   <h3>has datasheet<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#hasDatasheet</p>
+  <div class="comment">
+   <span class="markdown">This property links a hardware item to a datasheet.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1531,6 +1816,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="hasDocumentation">
   <h3>has documentation<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#hasDocumentation</p>
+  <div class="comment">
+   <span class="markdown">This property links a thing to documentation.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1557,6 +1845,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="hasDriver">
   <h3>has driver<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#hasDriver</p>
+  <div class="comment">
+   <span class="markdown">This property links a hardware item to a driver.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1574,9 +1865,35 @@ This section provides details for each class and property defined by Digital Ass
    </dl>
   </div>
  </div>
+ <div class="entity" id="hasDriverVersion">
+  <h3>has driver version<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/daont#hasDriverVersion</p>
+  <div class="comment">
+   <span class="markdown">This property links a hardware item to a software version.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#http://w3id.org/devops-infra/hardware#HardwareItem" title="http://w3id.org/devops-infra/hardware#HardwareItem">Hardware Item</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="#https://w3id.org/okn/o/sd#SoftwareVersion" title="https://w3id.org/okn/o/sd#SoftwareVersion">Software Version</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
  <div class="entity" id="hasFirmware">
   <h3>has firmware<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#hasFirmware</p>
+  <div class="comment">
+   <span class="markdown">This property links a hardware item to firmware.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1597,6 +1914,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="hasFirmwareVersion">
   <h3>has firmware version<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#hasFirmwareVersion</p>
+  <div class="comment">
+   <span class="markdown">This property links a hardware item to a software version.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1614,9 +1934,58 @@ This section provides details for each class and property defined by Digital Ass
    </dl>
   </div>
  </div>
+ <div class="entity" id="hasGPU">
+  <h3>has g p u<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/daont#hasGPU</p>
+  <div class="comment">
+   <span class="markdown">This property links a hardware item to a GPU.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#http://w3id.org/devops-infra/hardware#HardwareItem" title="http://w3id.org/devops-infra/hardware#HardwareItem">Hardware Item</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="#GPU" title="https://w3id.org/daont#GPU">G P U</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="hasHardwareItem">
+  <h3>has hardware item<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/daont#hasHardwareItem</p>
+  <div class="comment">
+   <span class="markdown">This property links a hardware item to a hardware item.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#http://w3id.org/devops-infra/hardware#HardwareItem" title="http://w3id.org/devops-infra/hardware#HardwareItem">Hardware Item</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="#http://w3id.org/devops-infra/hardware#HardwareItem" title="http://w3id.org/devops-infra/hardware#HardwareItem">Hardware Item</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
  <div class="entity" id="hasHardwareModel">
   <h3>has hardware model<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#hasHardwareModel</p>
+  <div class="comment">
+   <span class="markdown">This property links a hardware item to a hardware model.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1641,26 +2010,13 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="http://data.europa.eu/it6/hasInputModality">
   <h3>has input modality<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://data.europa.eu/it6/hasInputModality</p>
-  <div class="description">
-   <dl>
-    <dt>
-     has domain
-    </dt>
-    <dd>
-     <a href="#http://www.w3.org/ns/mls#Model" title="http://www.w3.org/ns/mls#Model">Model</a> <sup class="type-c" title="class">c</sup>
-    </dd>
-    <dt>
-     has range
-    </dt>
-    <dd>
-     <a href="#http://data.europa.eu/it6/Modality" title="http://data.europa.eu/it6/Modality">Modality</a> <sup class="type-c" title="class">c</sup>
-    </dd>
-   </dl>
-  </div>
  </div>
  <div class="entity" id="hasInterface">
   <h3>has interface<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#hasInterface</p>
+  <div class="comment">
+   <span class="markdown">This property links a hardware item to an interface.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1681,6 +2037,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="hasMaxClock">
   <h3>has max clock<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#hasMaxClock</p>
+  <div class="comment">
+   <span class="markdown">This property links a CPU to a quantity value.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1701,6 +2060,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="hasMaximumPowerConsumption">
   <h3>has maximum power consumption<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#hasMaximumPowerConsumption</p>
+  <div class="comment">
+   <span class="markdown">This property links a hardware item to a quantity value.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1721,6 +2083,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="hasModelCard">
   <h3>has model card<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#hasModelCard</p>
+  <div class="comment">
+   <span class="markdown">This property links a model to a model card.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1741,6 +2106,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="hasNetworkingConfiguration">
   <h3>has networking configuration<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#hasNetworkingConfiguration</p>
+  <div class="comment">
+   <span class="markdown">This property links a networking interface to a networking configuration.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1761,6 +2129,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="hasOntologyLanguage">
   <h3>has ontology language<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#hasOntologyLanguage</p>
+  <div class="comment">
+   <span class="markdown">This property links an ontology to an ontology language.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1782,22 +2153,52 @@ This section provides details for each class and property defined by Digital Ass
   <h3>has output<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://www.w3.org/ns/mls#hasOutput</p>
  </div>
- <div class="entity" id="http://data.europa.eu/it6/hasOutputModality">
-  <h3>has output modality<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
-  <p><strong>IRI:</strong> http://data.europa.eu/it6/hasOutputModality</p>
+ <div class="entity" id="hasOutputMediaTypeOrExtent">
+  <h3>has output media type or extent<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/daont#hasOutputMediaTypeOrExtent</p>
+  <div class="comment">
+   <span class="markdown">This property links software to a media type or extent.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
      has domain
     </dt>
     <dd>
-     <a href="#http://www.w3.org/ns/mls#Model" title="http://www.w3.org/ns/mls#Model">Model</a> <sup class="type-c" title="class">c</sup>
+     <a href="#http://w3id.org/devops-infra/software#Software" title="http://w3id.org/devops-infra/software#Software">Software</a> <sup class="type-c" title="class">c</sup>
     </dd>
     <dt>
      has range
     </dt>
     <dd>
-     <a href="#http://data.europa.eu/it6/Modality" title="http://data.europa.eu/it6/Modality">Modality</a> <sup class="type-c" title="class">c</sup>
+     <a href="#http://purl.org/dc/terms/MediaTypeOrExtent" title="http://purl.org/dc/terms/MediaTypeOrExtent">Media Type Or Extent</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="http://data.europa.eu/it6/hasOutputModality">
+  <h3>has output modality<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> http://data.europa.eu/it6/hasOutputModality</p>
+ </div>
+ <div class="entity" id="hasOutputStandard">
+  <h3>has output standard<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/daont#hasOutputStandard</p>
+  <div class="comment">
+   <span class="markdown">This property links software to a standard.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#http://w3id.org/devops-infra/software#Software" title="http://w3id.org/devops-infra/software#Software">Software</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="#http://purl.org/dc/terms/Standard" title="http://purl.org/dc/terms/Standard">Standard</a> <sup class="type-c" title="class">c</sup>
     </dd>
    </dl>
   </div>
@@ -1805,6 +2206,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="hasRAM">
   <h3>has r a m<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#hasRAM</p>
+  <div class="comment">
+   <span class="markdown">This property links a hardware item to RAM.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1825,6 +2229,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="hasRAMSize">
   <h3>has r a m size<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#hasRAMSize</p>
+  <div class="comment">
+   <span class="markdown">This property links RAM to a quantity value.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1845,6 +2252,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="hasRAMTechnology">
   <h3>has r a m technology<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#hasRAMTechnology</p>
+  <div class="comment">
+   <span class="markdown">This property links RAM to a RAM technology.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1865,6 +2275,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="hasRequirement">
   <h3>has requirement<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#hasRequirement</p>
+  <div class="comment">
+   <span class="markdown">This property associates software or a model with a requirement.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1879,6 +2292,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="hasRequirementType">
   <h3>has requirement type<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#hasRequirementType</p>
+  <div class="comment">
+   <span class="markdown">This property links a requirement to a requirement type.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1899,6 +2315,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="hasSBOM">
   <h3>has s b o m<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#hasSBOM</p>
+  <div class="comment">
+   <span class="markdown">This property links a software version to a software bill of materials.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1919,6 +2338,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="hasSignaturesPerSecond">
   <h3>has signatures per second<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#hasSignaturesPerSecond</p>
+  <div class="comment">
+   <span class="markdown">This property links a cryptographic hardware item to a quantity value.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1943,6 +2365,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="hasSpeedUp">
   <h3>has speed up<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#hasSpeedUp</p>
+  <div class="comment">
+   <span class="markdown">This property links a cryptographic hardware item to a quantity value.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1963,6 +2388,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="implementsProtocol">
   <h3>implements protocol<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#implementsProtocol</p>
+  <div class="comment">
+   <span class="markdown">This property links software to a protocol.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -1983,6 +2411,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="isAssociatedWithAIActRiskLevel">
   <h3>is associated with a i act risk level<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#isAssociatedWithAIActRiskLevel</p>
+  <div class="comment">
+   <span class="markdown">This property links a model to an AI Act risk level.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -2003,6 +2434,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="isAssociatedWithGDPRRiskLevel">
   <h3>is associated with g d p r risk level<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#isAssociatedWithGDPRRiskLevel</p>
+  <div class="comment">
+   <span class="markdown">This property links software to a risk level.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -2023,6 +2457,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="isMemberOfModelFamily">
   <h3>is member of model family<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#isMemberOfModelFamily</p>
+  <div class="comment">
+   <span class="markdown">This property links a model to a model family.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -2043,6 +2480,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="isTechnologyVersionOf">
   <h3>is technology version of<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#isTechnologyVersionOf</p>
+  <div class="comment">
+   <span class="markdown">This property links a technology version to a technology.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -2063,6 +2503,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="isTypicallyConfiguredWith">
   <h3>is typically configured with<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#isTypicallyConfiguredWith</p>
+  <div class="comment">
+   <span class="markdown">This property links a model to a hyperparameter.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -2083,6 +2526,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="isWrittenInProgrammingLanguage">
   <h3>is written in programming language<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#isWrittenInProgrammingLanguage</p>
+  <div class="comment">
+   <span class="markdown">This property links software to a programming language.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -2111,6 +2557,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="providesFeature">
   <h3>provides feature<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#providesFeature</p>
+  <div class="comment">
+   <span class="markdown">This property links software or a hardware item to a software or hardware feature.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -2135,6 +2584,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="referencesConnector">
   <h3>references connector<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#referencesConnector</p>
+  <div class="comment">
+   <span class="markdown">This property links a networking interface to a connector.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -2155,6 +2607,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="referencesPort">
   <h3>references port<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#referencesPort</p>
+  <div class="comment">
+   <span class="markdown">This property links a networking interface to a port.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -2175,6 +2630,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="requiredHardware">
   <h3>required hardware<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#requiredHardware</p>
+  <div class="comment">
+   <span class="markdown">This property links a hardware requirement to a hardware item.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -2192,9 +2650,35 @@ This section provides details for each class and property defined by Digital Ass
    </dl>
   </div>
  </div>
+ <div class="entity" id="requiredMediaTypeOrExtent">
+  <h3>required media type or extent<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/daont#requiredMediaTypeOrExtent</p>
+  <div class="comment">
+   <span class="markdown">This property links a data requirement to a media type or extent.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#DataRequirement" title="https://w3id.org/daont#DataRequirement">Data Requirement</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="#http://purl.org/dc/terms/MediaTypeOrExtent" title="http://purl.org/dc/terms/MediaTypeOrExtent">Media Type Or Extent</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
  <div class="entity" id="requiredSoftware">
   <h3>required software<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#requiredSoftware</p>
+  <div class="comment">
+   <span class="markdown">This property links a software requirement to software.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -2212,6 +2696,29 @@ This section provides details for each class and property defined by Digital Ass
    </dl>
   </div>
  </div>
+ <div class="entity" id="requiredStandard">
+  <h3>required standard<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/daont#requiredStandard</p>
+  <div class="comment">
+   <span class="markdown">This property links a data requirement to a standard.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#DataRequirement" title="https://w3id.org/daont#DataRequirement">Data Requirement</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="#http://purl.org/dc/terms/Standard" title="http://purl.org/dc/terms/Standard">Standard</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
  <div class="entity" id="http://purl.org/dc/terms/requires">
   <h3>requires<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> http://purl.org/dc/terms/requires</p>
@@ -2219,6 +2726,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="requiresMaximumValue">
   <h3>requires maximum value<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#requiresMaximumValue</p>
+  <div class="comment">
+   <span class="markdown">This property links a requirement to a quantity value.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -2239,6 +2749,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="requiresMinimumFirmwareVersion">
   <h3>requires minimum firmware version<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#requiresMinimumFirmwareVersion</p>
+  <div class="comment">
+   <span class="markdown">This property links a hardware feature to a software version.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -2259,6 +2772,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="requiresMinimumValue">
   <h3>requires minimum value<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#requiresMinimumValue</p>
+  <div class="comment">
+   <span class="markdown">This property links a requirement to a quantity value.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -2279,6 +2795,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="requiresValue">
   <h3>requires value<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#requiresValue</p>
+  <div class="comment">
+   <span class="markdown">This property links a requirement to a quantity value.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -2299,6 +2818,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="runsOnInterface">
   <h3>runs on interface<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#runsOnInterface</p>
+  <div class="comment">
+   <span class="markdown">This property links a protocol to an interface.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -2323,6 +2845,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="supportsAlgorithm">
   <h3>supports algorithm<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#supportsAlgorithm</p>
+  <div class="comment">
+   <span class="markdown">This property represents an algorithm supported by software or a hardware item.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -2337,6 +2862,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="supportsInterfaceTechnology">
   <h3>supports interface technology<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#supportsInterfaceTechnology</p>
+  <div class="comment">
+   <span class="markdown">This property links a hardware item to an interface technology.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -2361,6 +2889,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="usesDriver">
   <h3>uses driver<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#usesDriver</p>
+  <div class="comment">
+   <span class="markdown">This property links a networking configuration to a driver.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -2381,6 +2912,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="usesDriverVersion">
   <h3>uses driver version<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#usesDriverVersion</p>
+  <div class="comment">
+   <span class="markdown">This property links a networking configuration to a software version.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -2401,6 +2935,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="usesFirmware">
   <h3>uses firmware<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#usesFirmware</p>
+  <div class="comment">
+   <span class="markdown">This property links a networking configuration to firmware.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -2421,6 +2958,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="usesFirmwareVersion">
   <h3>uses firmware version<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#usesFirmwareVersion</p>
+  <div class="comment">
+   <span class="markdown">This property links a networking configuration to a software version.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -2441,6 +2981,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="usesInterfaceTechnology">
   <h3>uses interface technology<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#usesInterfaceTechnology</p>
+  <div class="comment">
+   <span class="markdown">This property links an interface to an interface technology.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -2461,6 +3004,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="usesInterfaceTechnologyVersion">
   <h3>uses interface technology version<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#usesInterfaceTechnologyVersion</p>
+  <div class="comment">
+   <span class="markdown">This property links an interface to an interface technology version.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -2497,6 +3043,7 @@ This section provides details for each class and property defined by Digital Ass
   <li><a href="#isTransportable" title="https://w3id.org/daont#isTransportable">is transportable</a></li>
   <li><a href="#numberOfCores" title="https://w3id.org/daont#numberOfCores">number of cores</a></li>
   <li><a href="#numberOfLanes" title="https://w3id.org/daont#numberOfLanes">number of lanes</a></li>
+  <li><a href="#openSource" title="https://w3id.org/daont#openSource">open source</a></li>
   <li><a href="#http://data.europa.eu/it6/size" title="http://data.europa.eu/it6/size">size</a></li>
   <li><a href="#https://w3id.org/okn/o/sd#softwareRequirements" title="https://w3id.org/okn/o/sd#softwareRequirements">software requirements</a></li>
   <li><a href="#https://schema.org/url" title="https://schema.org/url">url</a></li>
@@ -2508,6 +3055,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="availableAtSPARQLEndpoint">
   <h3>available at s p a r q l endpoint<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#availableAtSPARQLEndpoint</p>
+  <div class="comment">
+   <span class="markdown">This property links an ontology to a URI.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -2528,6 +3078,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="compliesWithAIAct">
   <h3>complies with a i act<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#compliesWithAIAct</p>
+  <div class="comment">
+   <span class="markdown">This property links a model to a boolean value.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -2548,6 +3101,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="compliesWithGDPR">
   <h3>complies with g d p r<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#compliesWithGDPR</p>
+  <div class="comment">
+   <span class="markdown">This property links software to a boolean value.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -2580,6 +3136,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="involvesPersonalData">
   <h3>involves personal data<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#involvesPersonalData</p>
+  <div class="comment">
+   <span class="markdown">This property indicates whether personal data is involved.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -2594,6 +3153,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="isIntendedForEdgeExecution">
   <h3>is intended for edge execution<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#isIntendedForEdgeExecution</p>
+  <div class="comment">
+   <span class="markdown">This property links a model to a boolean value.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -2614,6 +3176,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="isTransportable">
   <h3>is transportable<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#isTransportable</p>
+  <div class="comment">
+   <span class="markdown">This property links a hardware item to a boolean value.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -2634,6 +3199,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="numberOfCores">
   <h3>number of cores<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#numberOfCores</p>
+  <div class="comment">
+   <span class="markdown">This property links a CPU to an integer value.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -2654,6 +3222,9 @@ This section provides details for each class and property defined by Digital Ass
  <div class="entity" id="numberOfLanes">
   <h3>number of lanes<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/daont#numberOfLanes</p>
+  <div class="comment">
+   <span class="markdown">This property links a host interface to an integer value.</span>
+  </div>
   <div class="description">
    <dl>
     <dt>
@@ -2667,6 +3238,29 @@ This section provides details for each class and property defined by Digital Ass
     </dt>
     <dd>
      <a href="http://www.w3.org/2001/XMLSchema#integer" target="_blank" title="http://www.w3.org/2001/XMLSchema#integer">integer</a>
+    </dd>
+   </dl>
+  </div>
+ </div>
+ <div class="entity" id="openSource">
+  <h3>open source<sup class="type-dp" title="data property">dp</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#dataproperties">Data Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/daont#openSource</p>
+  <div class="comment">
+   <span class="markdown">This property links software to a boolean value.</span>
+  </div>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#http://w3id.org/devops-infra/software#Software" title="http://w3id.org/devops-infra/software#Software">Software</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
+     <a href="http://www.w3.org/2001/XMLSchema#boolean" target="_blank" title="http://www.w3.org/2001/XMLSchema#boolean">boolean</a>
     </dd>
    </dl>
   </div>

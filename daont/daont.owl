@@ -25,70 +25,92 @@
 @prefix ssn: <http://www.w3.org/ns/ssn/> .
 @prefix vann: <http://purl.org/vocab/vann/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dcam: <http://purl.org/dc/dcam/> .
 
 it6:classification a owl:ObjectProperty ;
     rdfs:label "classification" ;
-    rdfs:domain it6:Modality ;
-    rdfs:range skos:Concept .
+    skos:scopeNote "In the context of the DAOnt ontology, this property is used to link a modality to a concept." ;
+    dcam:domainIncludes it6:Modality ;
+    dcam:rangeIncludes skos:Concept .
 
 it6:hasInputModality a owl:ObjectProperty ;
     rdfs:label "has input modality" ;
-    rdfs:domain mls:Model ;
-    rdfs:range it6:Modality .
+    skos:scopeNote "In the context of the DAOnt ontology, this property is used to link a model to a modality." ;
+    dcam:domainIncludes mls:Model ;
+    dcam:rangeIncludes it6:Modality .
 
 it6:hasOutputModality a owl:ObjectProperty ;
     rdfs:label "has output modality" ;
-    rdfs:domain mls:Model ;
-    rdfs:range it6:Modality .
+    skos:scopeNote "In the context of the DAOnt ontology, this property is used to link a model to a modality." ;
+    dcam:domainIncludes mls:Model ;
+    dcam:rangeIncludes it6:Modality .
 
 it6:size a owl:DatatypeProperty ;
     rdfs:label "size" .
 
 dcterms:FileFormat a owl:Class ;
-    rdfs:label "File Format" .
+    rdfs:label "File Format" ;
+    skos:scopeNote "In the context of the DAOnt ontology, this class is used to represent a file format." .
 
 dcterms:Frequency a owl:Class ;
-    rdfs:label "Frequency" .
+    rdfs:label "Frequency" ;
+    skos:scopeNote "In the context of the DAOnt ontology, this class is used to represent a frequency." .
 
 dcterms:LicenseDocument a owl:Class ;
-    rdfs:label "License Document" .
+    rdfs:label "License Document" ;
+    skos:scopeNote "In the context of the DAOnt ontology, this class is used to represent a license document." .
 
 dcterms:LinguisticSystem a owl:Class ;
-    rdfs:label "Linguistic System" .
+    rdfs:label "Linguistic System" ;
+    skos:scopeNote "In the context of the DAOnt ontology, this class is used to represent a linguistic system." .
 
 dcterms:Location a owl:Class ;
-    rdfs:label "Location" .
-
-dcterms:MediaTypeOrExtent a owl:Class ;
-    rdfs:label "Media Type Or Extent" .
+    rdfs:label "Location" ;
+    skos:scopeNote "In the context of the DAOnt ontology, this class is used to represent a location." .
 
 dcterms:RightsStatement a owl:Class ;
-    rdfs:label "Rights Statement" .
-
-dcterms:Standard a owl:Class ;
-    rdfs:label "Standard" .
+    rdfs:label "Rights Statement" ;
+    skos:scopeNote "In the context of the DAOnt ontology, this class is used to represent a rights statement." .
 
 dcterms:accessRights a owl:ObjectProperty ;
-    rdfs:label "access rights" .
+    rdfs:label "access rights" ;
+    skos:scopeNote "In the context of the DAOnt ontology, this property is used to link model weights to a rights statement." ;
+    dcam:domainIncludes dao:ModelWeights ;
+    dcam:rangeIncludes dcterms:RightsStatement .
 
 dcterms:accrualPeriodicity a owl:ObjectProperty ;
-    rdfs:label "accrual periodicity" .
+    rdfs:label "accrual periodicity" ;
+    skos:scopeNote "In the context of the DAOnt ontology, this property is used to link a boolean value to a frequency." ;
+    dcam:domainIncludes xsd:boolean ;
+    dcam:rangeIncludes dcterms:Frequency .
 
 dcterms:conformsTo a owl:ObjectProperty ;
-    rdfs:label "conforms to" .
+    rdfs:label "conforms to" ;
+    skos:scopeNote "In the context of the DAOnt ontology, this property is used to link a distribution to a standard." ;
+    dcam:domainIncludes dcat:Distribution ;
+    dcam:rangeIncludes dcterms:Standard .
 
 dcterms:contributor a owl:AnnotationProperty .
 
 dcterms:creator a owl:AnnotationProperty,
         owl:ObjectProperty ;
-    rdfs:label "creator" .
+    rdfs:label "creator" ;
+    skos:scopeNote "In the context of the DAOnt ontology, this property is used to link a digital asset to an agent." ;
+    dcam:domainIncludes dao:DigitalAsset ;
+    dcam:rangeIncludes prov:Agent .
 
 dcterms:description a owl:AnnotationProperty,
         owl:DatatypeProperty ;
     rdfs:label "description" .
 
 dcterms:format a owl:ObjectProperty ;
-    rdfs:label "format" .
+    rdfs:label "format" ;
+    skos:scopeNote "In the context of the DAOnt ontology, this property is used to link a software bill of materials or an ontology document to a file format, and a URI value to a media type or extent." ;
+    dcam:domainIncludes dao:SoftwareBillOfMaterials,
+        fabio:OntologyDocument,
+        xsd:anyURI ;
+    dcam:rangeIncludes dcterms:FileFormat,
+        dcterms:MediaTypeOrExtent .
 
 dcterms:identifier a owl:DatatypeProperty ;
     rdfs:label "identifier" .
@@ -96,20 +118,34 @@ dcterms:identifier a owl:DatatypeProperty ;
 dcterms:issued a owl:AnnotationProperty .
 
 dcterms:language a owl:ObjectProperty ;
-    rdfs:label "language" .
+    rdfs:label "language" ;
+    skos:scopeNote "In the context of the DAOnt ontology, this property is used to link a dataset to a linguistic system." ;
+    dcam:domainIncludes dcat:Dataset ;
+    dcam:rangeIncludes dcterms:LinguisticSystem .
 
 dcterms:license a owl:AnnotationProperty,
         owl:ObjectProperty ;
-    rdfs:label "license" .
+    rdfs:label "license" ;
+    skos:scopeNote "In the context of the DAOnt ontology, this property is used to link a dataset, a boolean value, or a string value to a license document." ;
+    dcam:domainIncludes dcat:Dataset,
+        xsd:boolean,
+        xsd:string ;
+    dcam:rangeIncludes dcterms:LicenseDocument .
 
 dcterms:modified a owl:AnnotationProperty .
 
 dcterms:publisher a owl:AnnotationProperty,
         owl:ObjectProperty ;
-    rdfs:label "publisher" .
+    rdfs:label "publisher" ;
+    skos:scopeNote "In the context of the DAOnt ontology, this property is used to link a digital asset to an agent." ;
+    dcam:domainIncludes dao:DigitalAsset ;
+    dcam:rangeIncludes prov:Agent .
 
 dcterms:requires a owl:ObjectProperty ;
-    rdfs:label "requires" .
+    rdfs:label "requires" ;
+    skos:scopeNote "In the context of the DAOnt ontology, this property is used to link a distribution to a boolean value." ;
+    dcam:domainIncludes dcat:Distribution ;
+    dcam:rangeIncludes xsd:boolean .
 
 dcterms:title a owl:AnnotationProperty,
         owl:DatatypeProperty ;
@@ -118,74 +154,134 @@ dcterms:title a owl:AnnotationProperty,
 bibo:status a owl:AnnotationProperty .
 
 fabio:ApplicationProgrammingInterface a owl:Class ;
-    rdfs:label "Application Programming Interface" .
+    rdfs:label "Application Programming Interface" ;
+    skos:scopeNote "In the context of the DAOnt ontology, this class is used to represent an application programming interface." .
 
 fabio:OntologyDocument a owl:Class ;
-    rdfs:label "Ontology Document" .
+    rdfs:label "Ontology Document" ;
+    skos:scopeNote "In the context of the DAOnt ontology, this class is used to represent an ontology document." .
 
 frbr:realization a owl:ObjectProperty ;
-    rdfs:label "realization" .
+    rdfs:label "realization" ;
+    skos:scopeNote "In the context of the DAOnt ontology, this property is used to link an ontology to an ontology document." ;
+    dcam:domainIncludes fabio:Ontology ;
+    dcam:rangeIncludes fabio:OntologyDocument .
 
 vann:preferredNamespacePrefix a owl:AnnotationProperty .
 
 vann:preferredNamespaceUri a owl:AnnotationProperty .
 
 mlso:trainedOn a owl:ObjectProperty ;
-    rdfs:label "trained on" .
+    rdfs:label "trained on" ;
+    skos:scopeNote "In the context of the DAOnt ontology, this property is used to link a model to data." ;
+    dcam:domainIncludes mls:Model ;
+    dcam:rangeIncludes mls:Data .
+
+rdfs:Resource a owl:Class ;
+    rdfs:label "Resource" ;
+    skos:scopeNote "In the context of the DAOnt ontology, this class is used to represent a resource." .
 
 rdfs:label a owl:AnnotationProperty .
+
+owl:priorVersion a owl:AnnotationProperty .
 
 owl:versionIRI a owl:AnnotationProperty .
 
 owl:versionInfo a owl:AnnotationProperty .
 
+dcat:DataService a owl:Class ;
+    rdfs:label "Data Service" ;
+    skos:scopeNote "In the context of the DAOnt ontology, this class is used to represent a data service." .
+
 dcat:Dataset a owl:Class ;
-    rdfs:label "Dataset" .
+    rdfs:label "Dataset" ;
+    skos:scopeNote "In the context of the DAOnt ontology, this class is used to represent a dataset." .
 
 dcat:accessURL a owl:DatatypeProperty ;
     rdfs:label "access u r l" .
 
 dcat:distribution a owl:ObjectProperty ;
-    rdfs:label "distribution" .
+    rdfs:label "distribution" ;
+    skos:scopeNote "In the context of the DAOnt ontology, this property is used to link a boolean value to a distribution." ;
+    dcam:domainIncludes xsd:boolean ;
+    dcam:rangeIncludes dcat:Distribution .
+
+dcat:endpointDescription a owl:ObjectProperty ;
+    rdfs:label "endpoint description" ;
+    skos:scopeNote "In the context of the DAOnt ontology, this property is used to link a data service to a resource." ;
+    dcam:domainIncludes dcat:DataService ;
+    dcam:rangeIncludes rdfs:Resource .
+
+dcat:endpointURL a owl:ObjectProperty ;
+    rdfs:label "endpoint u r l" ;
+    skos:scopeNote "In the context of the DAOnt ontology, this property is used to link a data service to a resource." ;
+    dcam:domainIncludes dcat:DataService ;
+    dcam:rangeIncludes rdfs:Resource .
 
 locn:Address a owl:Class ;
-    rdfs:label "Address" .
+    rdfs:label "Address" ;
+    skos:scopeNote "In the context of the DAOnt ontology, this class is used to represent an address." .
 
 locn:address a owl:ObjectProperty ;
-    rdfs:label "address" .
+    rdfs:label "address" ;
+    skos:scopeNote "In the context of the DAOnt ontology, this property is used to link a hardware item to an address." ;
+    dcam:domainIncludes devopshw:HardwareItem ;
+    dcam:rangeIncludes locn:Address .
 
 locn:location a owl:ObjectProperty ;
-    rdfs:label "location" .
+    rdfs:label "location" ;
+    skos:scopeNote "In the context of the DAOnt ontology, this property is used to link a hardware item to a location." ;
+    dcam:domainIncludes devopshw:HardwareItem ;
+    dcam:rangeIncludes dcterms:Location .
 
 mls:Data a owl:Class ;
-    rdfs:label "Data" .
+    rdfs:label "Data" ;
+    skos:scopeNote "In the context of the DAOnt ontology, this class is used to represent data." .
 
 mls:EvaluationMeasure a owl:Class ;
-    rdfs:label "Evaluation Measure" .
+    rdfs:label "Evaluation Measure" ;
+    skos:scopeNote "In the context of the DAOnt ontology, this class is used to represent an evaluation measure." .
 
 mls:ModelEvaluation a owl:Class ;
-    rdfs:label "Model Evaluation" .
+    rdfs:label "Model Evaluation" ;
+    skos:scopeNote "In the context of the DAOnt ontology, this class is used to represent a model evaluation." .
 
 mls:Run a owl:Class ;
-    rdfs:label "Run" .
+    rdfs:label "Run" ;
+    skos:scopeNote "In the context of the DAOnt ontology, this class is used to represent a run." .
 
 mls:hasInput a owl:ObjectProperty ;
-    rdfs:label "has input" .
+    rdfs:label "has input" ;
+    skos:scopeNote "In the context of the DAOnt ontology, this property is used to link a run to data." ;
+    dcam:domainIncludes mls:Run ;
+    dcam:rangeIncludes mls:Data .
 
 mls:hasOutput a owl:ObjectProperty ;
-    rdfs:label "has output" .
+    rdfs:label "has output" ;
+    skos:scopeNote "In the context of the DAOnt ontology, this property is used to link a run to a model, a model evaluation, or model weights." ;
+    dcam:domainIncludes mls:Run ;
+    dcam:rangeIncludes mls:Model,
+        mls:ModelEvaluation,
+        dao:ModelWeights .
 
 mls:hasValue a owl:DatatypeProperty ;
     rdfs:label "has value" .
 
 mls:specifiedBy a owl:ObjectProperty ;
-    rdfs:label "specified by" .
+    rdfs:label "specified by" ;
+    skos:scopeNote "In the context of the DAOnt ontology, this property is used to link a model evaluation to an evaluation measure." ;
+    dcam:domainIncludes mls:ModelEvaluation ;
+    dcam:rangeIncludes mls:EvaluationMeasure .
 
 prov:Agent a owl:Class ;
-    rdfs:label "Agent" .
+    rdfs:label "Agent" ;
+    skos:scopeNote "In the context of the DAOnt ontology, this class is used to represent an agent." .
 
 prov:wasDerivedFrom a owl:ObjectProperty ;
-    rdfs:label "was derived from" .
+    rdfs:label "was derived from" ;
+    skos:scopeNote "In the context of the DAOnt ontology, this property is used to link a dataset to a boolean value." ;
+    dcam:domainIncludes dcat:Dataset ;
+    dcam:rangeIncludes xsd:boolean .
 
 schema:citation a owl:AnnotationProperty .
 
@@ -199,34 +295,39 @@ schema:url a owl:DatatypeProperty ;
     dcterms:contributor <https://orcid.org/0000-0003-1948-807X>,
         <https://orcid.org/0000-0003-3139-3049> ;
     dcterms:creator <https://orcid.org/0000-0003-1427-3723> ;
-    dcterms:description "The Digital Assets Ontology (DAOnt) addresses the digital assets domain, that is, any hardware, software, data, or service that exists in or interacts with a digital ecosystem and provides functional or informational value." ;
-    dcterms:issued "2025-10-27" ;
+    dcterms:description "The Digital Assets Ontology (DAOnt) addresses the digital assets domain, that is, any hardware, software, dataset, machine learning model, ontology, or data service that exists in or interacts with a digital ecosystem and provides functional or informational value." ;
+    dcterms:issued "2026-11-06" ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-03-27" ;
+    dcterms:modified "2026-11-06" ;
     dcterms:publisher <https://ror.org/046bfkz44> ;
     dcterms:title "Digital Assets Ontology (DAOnt)" ;
-    bibo:status "Draft Ontology"@en ;
+    bibo:status "Published Ontology"@en ;
     vann:preferredNamespacePrefix "dao" ;
     vann:preferredNamespaceUri "https://w3id.org/daont#" ;
-    owl:versionIRI <https://w3id.org/daont/0.0.1> ;
-    owl:versionInfo "0.0.1" ;
+    owl:priorVersion <https://w3id.org/daont/0.0.1> ;
+    owl:versionIRI <https://w3id.org/daont/1.0.0> ;
+    owl:versionInfo "1.0.0" ;
     schema:citation "Carriero, V.A., Grassi, M., Carenini, A. (2026). Digital Assets Ontology (DAOnt)." ;
     schema:funding <https://doi.org/10.3030/101140087> ;
     mod:createdWith <https://chowlk.linkeddata.es/> .
 
 dao:ClassicalAlgorithm a owl:Class ;
     rdfs:label "Classical Algorithm" ;
+    rdfs:comment "This class represents a classical algorithm." ;
     rdfs:subClassOf fabio:Algorithm .
 
 dao:DPU a owl:Class ;
     rdfs:label "D P U" ;
+    rdfs:comment "This class represents a DPU." ;
     rdfs:subClassOf devopshw:HardwareItem .
 
 dao:DigitalAsset a owl:Class ;
-    rdfs:label "Digital Asset" .
+    rdfs:label "Digital Asset" ;
+    rdfs:comment "This class represents a digital asset." .
 
 dao:EdgeNode a owl:Class ;
     rdfs:label "Edge Node" ;
+    rdfs:comment "This class represents an edge node." ;
     rdfs:subClassOf devopshw:HardwareItem .
 
 dao:Ethernet a owl:NamedIndividual,
@@ -235,6 +336,11 @@ dao:Ethernet a owl:NamedIndividual,
 dao:HighRisk a owl:NamedIndividual,
         dao:AIActRiskLevel .
 
+dao:InputDataRequirement a owl:Class ;
+    rdfs:label "Input Data Requirement" ;
+    rdfs:comment "This class represents an input data requirement." ;
+    rdfs:subClassOf dao:DataRequirement .
+
 dao:LimitedRisk a owl:NamedIndividual,
         dao:AIActRiskLevel .
 
@@ -242,28 +348,38 @@ dao:MinimalRisk a owl:NamedIndividual,
         dao:AIActRiskLevel .
 
 dao:ModelWeights a owl:Class ;
-    rdfs:label "Model Weights" .
+    rdfs:label "Model Weights" ;
+    rdfs:comment "This class represents model weights." .
 
 dao:OWL a owl:NamedIndividual,
         dao:OntologyLanguage .
 
 dao:OperatingSystem a owl:Class ;
     rdfs:label "Operating System" ;
+    rdfs:comment "This class represents an operating system." ;
     rdfs:subClassOf devopssw:Software .
+
+dao:OutputDataRequirement a owl:Class ;
+    rdfs:label "Output Data Requirement" ;
+    rdfs:comment "This class represents an output data requirement." ;
+    rdfs:subClassOf dao:DataRequirement .
 
 dao:PCIexpress a owl:NamedIndividual,
         dao:InterfaceTechnology .
 
 dao:PQCAccelerator a owl:Class ;
     rdfs:label "P Q C Accelerator" ;
+    rdfs:comment "This class represents a post-quantum cryptography accelerator." ;
     rdfs:subClassOf dao:CryptographicHardwareItem .
 
 dao:PostQuantumCryptographicAlgorithm a owl:Class ;
     rdfs:label "Post Quantum Cryptographic Algorithm" ;
+    rdfs:comment "This class represents a post-quantum cryptographic algorithm." ;
     rdfs:subClassOf dao:CryptographicAlgorithm .
 
 dao:QuantumResistantSecureElement a owl:Class ;
     rdfs:label "Quantum Resistant Secure Element" ;
+    rdfs:comment "This class represents a quantum-resistant secure element." ;
     rdfs:subClassOf dao:CryptographicHardwareItem .
 
 dao:RDF a owl:NamedIndividual,
@@ -283,6 +399,7 @@ dao:SPS a qudt:Unit,
 
 dao:SignatureAlgorithm a owl:Class ;
     rdfs:label "Signature Algorithm" ;
+    rdfs:comment "This class represents a signature algorithm." ;
     rdfs:subClassOf dao:CryptographicAlgorithm .
 
 dao:UnacceptableRisk a owl:NamedIndividual,
@@ -290,231 +407,319 @@ dao:UnacceptableRisk a owl:NamedIndividual,
 
 dao:VirtualInterface a owl:Class ;
     rdfs:label "Virtual Interface" ;
+    rdfs:comment "This class represents a virtual interface." ;
     rdfs:subClassOf [ a owl:Class ;
             owl:intersectionOf ( devopssw:Software dao:Interface ) ] .
 
 dao:appliesToHardwareType a owl:ObjectProperty ;
     rdfs:label "applies to hardware type" ;
+    rdfs:comment "This property links a requirement to a hardware type." ;
     rdfs:domain dao:Requirement ;
     rdfs:range dao:HardwareType .
 
 dao:appliesToProperty a owl:ObjectProperty ;
     rdfs:label "applies to property" ;
+    rdfs:comment "This property links a requirement to a property." ;
     rdfs:domain dao:Requirement ;
     rdfs:range ssn:Property .
 
 dao:appliesToSoftwareType a owl:ObjectProperty ;
     rdfs:label "applies to software type" ;
+    rdfs:comment "This property links a requirement to a software type." ;
     rdfs:domain dao:Requirement ;
     rdfs:range dao:SoftwareType .
 
 dao:availableAtSPARQLEndpoint a owl:DatatypeProperty ;
     rdfs:label "available at s p a r q l endpoint" ;
+    rdfs:comment "This property links an ontology to a URI." ;
     rdfs:domain fabio:Ontology ;
     rdfs:range xsd:anyURI .
 
 dao:belongsToCPUFamily a owl:ObjectProperty ;
     rdfs:label "belongs to c p u family" ;
+    rdfs:comment "This property links a CPU to a CPU family." ;
     rdfs:domain dao:CPU ;
     rdfs:range dao:CPUFamily .
 
 dao:compliesWithAIAct a owl:DatatypeProperty ;
     rdfs:label "complies with a i act" ;
+    rdfs:comment "This property links a model to a boolean value." ;
     rdfs:domain mls:Model ;
     rdfs:range xsd:boolean .
 
 dao:compliesWithGDPR a owl:DatatypeProperty ;
     rdfs:label "complies with g d p r" ;
+    rdfs:comment "This property links software to a boolean value." ;
     rdfs:domain devopssw:Software ;
     rdfs:range xsd:boolean .
 
+dao:connectedToHardwareItem a owl:ObjectProperty ;
+    rdfs:label "connected to hardware item" ;
+    rdfs:comment "This property links a hardware item to a hardware item." ;
+    rdfs:domain devopshw:HardwareItem ;
+    rdfs:range devopshw:HardwareItem .
+
 dao:exposesAPI a owl:ObjectProperty ;
     rdfs:label "exposes a p i" ;
+    rdfs:comment "This property represents an API exposed by software or a hardware item." ;
     rdfs:domain [ a owl:Class ;
             owl:unionOf ( devopssw:Software devopshw:HardwareItem ) ] .
 
 dao:hasBitrate a owl:ObjectProperty ;
     rdfs:label "has bitrate" ;
+    rdfs:comment "This property links a port to a quantity value." ;
     rdfs:domain dao:Port ;
     rdfs:range qudt:QuantityValue .
 
 dao:hasByteSize a owl:ObjectProperty ;
     rdfs:label "has byte size" ;
+    rdfs:comment "This property links a distribution to a quantity value." ;
     rdfs:domain dcat:Distribution ;
     rdfs:range qudt:QuantityValue .
 
 dao:hasCPU a owl:ObjectProperty ;
     rdfs:label "has c p u" ;
+    rdfs:comment "This property links a hardware item to a CPU." ;
     rdfs:domain devopshw:HardwareItem ;
     rdfs:range dao:CPU .
 
 dao:hasCPUArchitecture a owl:ObjectProperty ;
     rdfs:label "has c p u architecture" ;
+    rdfs:comment "This property links a CPU to a CPU architecture." ;
     rdfs:domain dao:CPU ;
     rdfs:range dao:CPUArchitecture .
 
 dao:hasConnectorType a owl:ObjectProperty ;
     rdfs:label "has connector type" ;
+    rdfs:comment "This property links a connector to a connector type." ;
     rdfs:domain dao:Connector ;
     rdfs:range dao:ConnectorType .
 
 dao:hasDatasheet a owl:ObjectProperty ;
     rdfs:label "has datasheet" ;
+    rdfs:comment "This property links a hardware item to a datasheet." ;
     rdfs:domain devopshw:HardwareItem ;
     rdfs:range dao:Datasheet ;
     rdfs:subPropertyOf dao:hasDocumentation .
 
 dao:hasDriver a owl:ObjectProperty ;
     rdfs:label "has driver" ;
+    rdfs:comment "This property links a hardware item to a driver." ;
     rdfs:domain devopshw:HardwareItem ;
     rdfs:range dao:Driver .
 
+dao:hasDriverVersion a owl:ObjectProperty ;
+    rdfs:label "has driver version" ;
+    rdfs:comment "This property links a hardware item to a software version." ;
+    rdfs:domain devopshw:HardwareItem ;
+    rdfs:range sd:SoftwareVersion .
+
 dao:hasFirmware a owl:ObjectProperty ;
     rdfs:label "has firmware" ;
+    rdfs:comment "This property links a hardware item to firmware." ;
     rdfs:domain devopshw:HardwareItem ;
     rdfs:range dao:Firmware .
 
 dao:hasFirmwareVersion a owl:ObjectProperty ;
     rdfs:label "has firmware version" ;
+    rdfs:comment "This property links a hardware item to a software version." ;
     rdfs:domain devopshw:HardwareItem ;
     rdfs:range sd:SoftwareVersion .
 
+dao:hasGPU a owl:ObjectProperty ;
+    rdfs:label "has g p u" ;
+    rdfs:comment "This property links a hardware item to a GPU." ;
+    rdfs:domain devopshw:HardwareItem ;
+    rdfs:range dao:GPU .
+
+dao:hasHardwareItem a owl:ObjectProperty ;
+    rdfs:label "has hardware item" ;
+    rdfs:comment "This property links a hardware item to a hardware item." ;
+    rdfs:domain devopshw:HardwareItem ;
+    rdfs:range devopshw:HardwareItem .
+
 dao:hasHardwareModel a owl:ObjectProperty ;
     rdfs:label "has hardware model" ;
+    rdfs:comment "This property links a hardware item to a hardware model." ;
     rdfs:domain devopshw:HardwareItem ;
     rdfs:range dao:HardwareModel .
 
 dao:hasInterface a owl:ObjectProperty ;
     rdfs:label "has interface" ;
+    rdfs:comment "This property links a hardware item to an interface." ;
     rdfs:domain devopshw:HardwareItem ;
     rdfs:range dao:Interface .
 
 dao:hasMaxClock a owl:ObjectProperty ;
     rdfs:label "has max clock" ;
+    rdfs:comment "This property links a CPU to a quantity value." ;
     rdfs:domain dao:CPU ;
     rdfs:range qudt:QuantityValue .
 
 dao:hasMaximumPowerConsumption a owl:ObjectProperty ;
     rdfs:label "has maximum power consumption" ;
+    rdfs:comment "This property links a hardware item to a quantity value." ;
     rdfs:domain devopshw:HardwareItem ;
     rdfs:range qudt:QuantityValue .
 
 dao:hasModelCard a owl:ObjectProperty ;
     rdfs:label "has model card" ;
+    rdfs:comment "This property links a model to a model card." ;
     rdfs:domain mls:Model ;
     rdfs:range dao:ModelCard .
 
 dao:hasNetworkingConfiguration a owl:ObjectProperty ;
     rdfs:label "has networking configuration" ;
+    rdfs:comment "This property links a networking interface to a networking configuration." ;
     rdfs:domain dao:NetworkingInterface ;
     rdfs:range dao:NetworkingConfiguration .
 
 dao:hasOntologyLanguage a owl:ObjectProperty ;
     rdfs:label "has ontology language" ;
+    rdfs:comment "This property links an ontology to an ontology language." ;
     rdfs:domain fabio:Ontology ;
     rdfs:range dao:OntologyLanguage .
 
+dao:hasOutputMediaTypeOrExtent a owl:ObjectProperty ;
+    rdfs:label "has output media type or extent" ;
+    rdfs:comment "This property links software to a media type or extent." ;
+    rdfs:domain devopssw:Software ;
+    rdfs:range dcterms:MediaTypeOrExtent .
+
+dao:hasOutputStandard a owl:ObjectProperty ;
+    rdfs:label "has output standard" ;
+    rdfs:comment "This property links software to a standard." ;
+    rdfs:domain devopssw:Software ;
+    rdfs:range dcterms:Standard .
+
 dao:hasRAM a owl:ObjectProperty ;
     rdfs:label "has r a m" ;
+    rdfs:comment "This property links a hardware item to RAM." ;
     rdfs:domain devopshw:HardwareItem ;
     rdfs:range dao:RAM .
 
 dao:hasRAMSize a owl:ObjectProperty ;
     rdfs:label "has r a m size" ;
+    rdfs:comment "This property links RAM to a quantity value." ;
     rdfs:domain dao:RAM ;
     rdfs:range qudt:QuantityValue .
 
 dao:hasRAMTechnology a owl:ObjectProperty ;
     rdfs:label "has r a m technology" ;
+    rdfs:comment "This property links RAM to a RAM technology." ;
     rdfs:domain dao:RAM ;
     rdfs:range dao:RAMTechnology .
 
 dao:hasRequirement a owl:ObjectProperty ;
     rdfs:label "has requirement" ;
+    rdfs:comment "This property associates software or a model with a requirement." ;
     rdfs:domain [ a owl:Class ;
             owl:unionOf ( devopssw:Software mls:Model ) ] .
 
 dao:hasRequirementType a owl:ObjectProperty ;
     rdfs:label "has requirement type" ;
+    rdfs:comment "This property links a requirement to a requirement type." ;
     rdfs:domain dao:Requirement ;
     rdfs:range dao:RequirementType .
 
 dao:hasSBOM a owl:ObjectProperty ;
     rdfs:label "has s b o m" ;
+    rdfs:comment "This property links a software version to a software bill of materials." ;
     rdfs:domain sd:SoftwareVersion ;
     rdfs:range dao:SoftwareBillOfMaterials .
 
 dao:hasSignaturesPerSecond a owl:ObjectProperty ;
     rdfs:label "has signatures per second" ;
+    rdfs:comment "This property links a cryptographic hardware item to a quantity value." ;
     rdfs:domain dao:CryptographicHardwareItem ;
     rdfs:range qudt:QuantityValue .
 
 dao:hasSpeedUp a owl:ObjectProperty ;
     rdfs:label "has speed up" ;
+    rdfs:comment "This property links a cryptographic hardware item to a quantity value." ;
     rdfs:domain dao:CryptographicHardwareItem ;
     rdfs:range qudt:QuantityValue .
 
 dao:implementsProtocol a owl:ObjectProperty ;
     rdfs:label "implements protocol" ;
+    rdfs:comment "This property links software to a protocol." ;
     rdfs:domain devopssw:Software ;
     rdfs:range dao:Protocol .
 
 dao:involvesPersonalData a owl:DatatypeProperty ;
     rdfs:label "involves personal data" ;
+    rdfs:comment "This property indicates whether personal data is involved." ;
     rdfs:range xsd:boolean .
 
 dao:isAssociatedWithAIActRiskLevel a owl:ObjectProperty ;
     rdfs:label "is associated with a i act risk level" ;
+    rdfs:comment "This property links a model to an AI Act risk level." ;
     rdfs:domain mls:Model ;
     rdfs:range dao:AIActRiskLevel .
 
 dao:isAssociatedWithGDPRRiskLevel a owl:ObjectProperty ;
     rdfs:label "is associated with g d p r risk level" ;
+    rdfs:comment "This property links software to a risk level." ;
     rdfs:domain devopssw:Software ;
     rdfs:range dpv:RiskLevel .
 
 dao:isIntendedForEdgeExecution a owl:DatatypeProperty ;
     rdfs:label "is intended for edge execution" ;
+    rdfs:comment "This property links a model to a boolean value." ;
     rdfs:domain mls:Model ;
     rdfs:range xsd:boolean .
 
 dao:isMemberOfModelFamily a owl:ObjectProperty ;
     rdfs:label "is member of model family" ;
+    rdfs:comment "This property links a model to a model family." ;
     rdfs:domain mls:Model ;
     rdfs:range dao:ModelFamily .
 
 dao:isTechnologyVersionOf a owl:ObjectProperty ;
     rdfs:label "is technology version of" ;
+    rdfs:comment "This property links a technology version to a technology." ;
     rdfs:domain dao:TechnologyVersion ;
     rdfs:range dao:Technology .
 
 dao:isTransportable a owl:DatatypeProperty ;
     rdfs:label "is transportable" ;
+    rdfs:comment "This property links a hardware item to a boolean value." ;
     rdfs:domain devopshw:HardwareItem ;
     rdfs:range xsd:boolean .
 
 dao:isTypicallyConfiguredWith a owl:ObjectProperty ;
     rdfs:label "is typically configured with" ;
+    rdfs:comment "This property links a model to a hyperparameter." ;
     rdfs:domain mls:Model ;
     rdfs:range mls:HyperParameter .
 
 dao:isWrittenInProgrammingLanguage a owl:ObjectProperty ;
     rdfs:label "is written in programming language" ;
+    rdfs:comment "This property links software to a programming language." ;
     rdfs:domain devopssw:Software ;
     rdfs:range amv:ProgrammingLanguage .
 
 dao:numberOfCores a owl:DatatypeProperty ;
     rdfs:label "number of cores" ;
+    rdfs:comment "This property links a CPU to an integer value." ;
     rdfs:domain dao:CPU ;
     rdfs:range xsd:integer .
 
 dao:numberOfLanes a owl:DatatypeProperty ;
     rdfs:label "number of lanes" ;
+    rdfs:comment "This property links a host interface to an integer value." ;
     rdfs:domain dao:HostInterface ;
     rdfs:range xsd:integer .
 
+dao:openSource a owl:DatatypeProperty ;
+    rdfs:label "open source" ;
+    rdfs:comment "This property links software to a boolean value." ;
+    rdfs:domain devopssw:Software ;
+    rdfs:range xsd:boolean .
+
 dao:providesFeature a owl:ObjectProperty ;
     rdfs:label "provides feature" ;
+    rdfs:comment "This property links software or a hardware item to a software or hardware feature." ;
     rdfs:domain [ a owl:Class ;
             owl:unionOf ( devopssw:Software devopshw:HardwareItem ) ] ;
     rdfs:range [ a owl:Class ;
@@ -522,91 +727,123 @@ dao:providesFeature a owl:ObjectProperty ;
 
 dao:referencesConnector a owl:ObjectProperty ;
     rdfs:label "references connector" ;
+    rdfs:comment "This property links a networking interface to a connector." ;
     rdfs:domain dao:NetworkingInterface ;
     rdfs:range dao:Connector .
 
 dao:referencesPort a owl:ObjectProperty ;
     rdfs:label "references port" ;
+    rdfs:comment "This property links a networking interface to a port." ;
     rdfs:domain dao:NetworkingInterface ;
     rdfs:range dao:Port .
 
 dao:requiredHardware a owl:ObjectProperty ;
     rdfs:label "required hardware" ;
+    rdfs:comment "This property links a hardware requirement to a hardware item." ;
     rdfs:domain dao:HardwareRequirement ;
     rdfs:range devopshw:HardwareItem .
 
+dao:requiredMediaTypeOrExtent a owl:ObjectProperty ;
+    rdfs:label "required media type or extent" ;
+    rdfs:comment "This property links a data requirement to a media type or extent." ;
+    rdfs:domain dao:DataRequirement ;
+    rdfs:range dcterms:MediaTypeOrExtent .
+
 dao:requiredSoftware a owl:ObjectProperty ;
     rdfs:label "required software" ;
+    rdfs:comment "This property links a software requirement to software." ;
     rdfs:domain dao:SoftwareRequirement ;
     rdfs:range devopssw:Software .
 
+dao:requiredStandard a owl:ObjectProperty ;
+    rdfs:label "required standard" ;
+    rdfs:comment "This property links a data requirement to a standard." ;
+    rdfs:domain dao:DataRequirement ;
+    rdfs:range dcterms:Standard .
+
 dao:requiresMaximumValue a owl:ObjectProperty ;
     rdfs:label "requires maximum value" ;
+    rdfs:comment "This property links a requirement to a quantity value." ;
     rdfs:domain dao:Requirement ;
     rdfs:range qudt:QuantityValue .
 
 dao:requiresMinimumFirmwareVersion a owl:ObjectProperty ;
     rdfs:label "requires minimum firmware version" ;
+    rdfs:comment "This property links a hardware feature to a software version." ;
     rdfs:domain dao:HardwareFeature ;
     rdfs:range sd:SoftwareVersion .
 
 dao:requiresMinimumValue a owl:ObjectProperty ;
     rdfs:label "requires minimum value" ;
+    rdfs:comment "This property links a requirement to a quantity value." ;
     rdfs:domain dao:Requirement ;
     rdfs:range qudt:QuantityValue .
 
 dao:requiresValue a owl:ObjectProperty ;
     rdfs:label "requires value" ;
+    rdfs:comment "This property links a requirement to a quantity value." ;
     rdfs:domain dao:Requirement ;
     rdfs:range qudt:QuantityValue .
 
 dao:runsOnInterface a owl:ObjectProperty ;
     rdfs:label "runs on interface" ;
+    rdfs:comment "This property links a protocol to an interface." ;
     rdfs:domain dao:Protocol ;
     rdfs:range dao:Interface .
 
 dao:supportsAlgorithm a owl:ObjectProperty ;
     rdfs:label "supports algorithm" ;
+    rdfs:comment "This property represents an algorithm supported by software or a hardware item." ;
     rdfs:domain [ a owl:Class ;
             owl:unionOf ( devopssw:Software devopshw:HardwareItem ) ] .
 
 dao:supportsInterfaceTechnology a owl:ObjectProperty ;
     rdfs:label "supports interface technology" ;
+    rdfs:comment "This property links a hardware item to an interface technology." ;
     rdfs:domain devopshw:HardwareItem ;
     rdfs:range dao:InterfaceTechnology .
 
 dao:usesDriver a owl:ObjectProperty ;
     rdfs:label "uses driver" ;
+    rdfs:comment "This property links a networking configuration to a driver." ;
     rdfs:domain dao:NetworkingConfiguration ;
     rdfs:range dao:Driver .
 
 dao:usesDriverVersion a owl:ObjectProperty ;
     rdfs:label "uses driver version" ;
+    rdfs:comment "This property links a networking configuration to a software version." ;
     rdfs:domain dao:NetworkingConfiguration ;
     rdfs:range sd:SoftwareVersion .
 
 dao:usesFirmware a owl:ObjectProperty ;
     rdfs:label "uses firmware" ;
+    rdfs:comment "This property links a networking configuration to firmware." ;
     rdfs:domain dao:NetworkingConfiguration ;
     rdfs:range dao:Firmware .
 
 dao:usesFirmwareVersion a owl:ObjectProperty ;
     rdfs:label "uses firmware version" ;
+    rdfs:comment "This property links a networking configuration to a software version." ;
     rdfs:domain dao:NetworkingConfiguration ;
     rdfs:range sd:SoftwareVersion .
 
 dao:usesInterfaceTechnology a owl:ObjectProperty ;
     rdfs:label "uses interface technology" ;
+    rdfs:comment "This property links an interface to an interface technology." ;
     rdfs:domain dao:Interface ;
     rdfs:range dao:InterfaceTechnology .
 
 dao:usesInterfaceTechnologyVersion a owl:ObjectProperty ;
     rdfs:label "uses interface technology version" ;
+    rdfs:comment "This property links an interface to an interface technology version." ;
     rdfs:domain dao:Interface ;
     rdfs:range dao:InterfaceTechnologyVersion .
 
 sd:hasSoftwareVersion a owl:ObjectProperty ;
-    rdfs:label "has software version" .
+    rdfs:label "has software version" ;
+    skos:scopeNote "In the context of the DAOnt ontology, this property is used to link a boolean value to a software version." ;
+    dcam:domainIncludes xsd:boolean ;
+    dcam:rangeIncludes sd:SoftwareVersion .
 
 sd:hasVersionId a owl:DatatypeProperty ;
     rdfs:label "has version id" .
@@ -618,194 +855,267 @@ qudt:Unit a owl:Class ;
     rdfs:label "Unit" .
 
 devopscore:Resource a owl:Class ;
-    rdfs:label "Resource" .
+    rdfs:label "Resource" ;
+    skos:scopeNote "In the context of the DAOnt ontology, this class is used to represent a resource." .
 
 devopssw:File a owl:Class ;
-    rdfs:label "File" .
+    rdfs:label "File" ;
+    skos:scopeNote "In the context of the DAOnt ontology, this class is used to represent a file." .
 
 owl:Thing a owl:Class ;
-    rdfs:label "Thing" .
+    rdfs:label "Thing" ;
+    skos:scopeNote "In the context of the DAOnt ontology, this class is used to represent a thing." .
 
 skos:Concept a owl:Class ;
-    rdfs:label "Concept" .
+    rdfs:label "Concept" ;
+    skos:scopeNote "In the context of the DAOnt ontology, this class is used to represent a concept." .
 
 dcat:Distribution a owl:Class ;
-    rdfs:label "Distribution" .
+    rdfs:label "Distribution" ;
+    skos:scopeNote "In the context of the DAOnt ontology, this class is used to represent a distribution." .
 
 mls:HyperParameter a owl:Class ;
-    rdfs:label "Hyper Parameter" .
+    rdfs:label "Hyper Parameter" ;
+    skos:scopeNote "In the context of the DAOnt ontology, this class is used to represent a hyperparameter." .
 
 ssn:Property a owl:Class ;
-    rdfs:label "Property" .
+    rdfs:label "Property" ;
+    skos:scopeNote "In the context of the DAOnt ontology, this class is used to represent a property." .
 
 amv:ProgrammingLanguage a owl:Class ;
-    rdfs:label "Programming Language" .
+    rdfs:label "Programming Language" ;
+    skos:scopeNote "In the context of the DAOnt ontology, this class is used to represent a programming language." .
 
 dao:CPUArchitecture a owl:Class ;
-    rdfs:label "C P U Architecture" .
+    rdfs:label "C P U Architecture" ;
+    rdfs:comment "This class represents a CPU architecture." .
 
 dao:CPUFamily a owl:Class ;
-    rdfs:label "C P U Family" .
+    rdfs:label "C P U Family" ;
+    rdfs:comment "This class represents a CPU family." .
 
 dao:ConnectorType a owl:Class ;
-    rdfs:label "Connector Type" .
+    rdfs:label "Connector Type" ;
+    rdfs:comment "This class represents a connector type." .
 
 dao:Datasheet a owl:Class ;
     rdfs:label "Datasheet" ;
+    rdfs:comment "This class represents a datasheet." ;
     rdfs:subClassOf dao:Documentation .
 
+dao:GPU a owl:Class ;
+    rdfs:label "G P U" ;
+    rdfs:comment "This class represents a GPU." .
+
 dao:HardwareModel a owl:Class ;
-    rdfs:label "Hardware Model" .
+    rdfs:label "Hardware Model" ;
+    rdfs:comment "This class represents a hardware model." .
 
 dao:HardwareRequirement a owl:Class ;
     rdfs:label "Hardware Requirement" ;
+    rdfs:comment "This class represents a hardware requirement." ;
     rdfs:subClassOf dao:Requirement .
 
 dao:HardwareType a owl:Class ;
-    rdfs:label "Hardware Type" .
+    rdfs:label "Hardware Type" ;
+    rdfs:comment "This class represents a hardware type." .
 
 dao:HostInterface a owl:Class ;
     rdfs:label "Host Interface" ;
+    rdfs:comment "This class represents a host interface." ;
     rdfs:subClassOf dao:Interface .
 
 dao:InterfaceTechnologyVersion a owl:Class ;
     rdfs:label "Interface Technology Version" ;
+    rdfs:comment "This class represents an interface technology version." ;
     rdfs:subClassOf dao:TechnologyVersion .
 
 dao:ModelCard a owl:Class ;
     rdfs:label "Model Card" ;
+    rdfs:comment "This class represents a model card." ;
     rdfs:subClassOf dao:Documentation .
 
 dao:ModelFamily a owl:Class ;
-    rdfs:label "Model Family" .
+    rdfs:label "Model Family" ;
+    rdfs:comment "This class represents a model family." .
 
 dao:PhysicalInterface a owl:Class ;
     rdfs:label "Physical Interface" ;
+    rdfs:comment "This class represents a physical interface." ;
     rdfs:subClassOf [ a owl:Class ;
             owl:intersectionOf ( devopshw:HardwareItem dao:Interface ) ] .
 
 dao:RAMTechnology a owl:Class ;
     rdfs:label "R A M Technology" ;
+    rdfs:comment "This class represents a RAM technology." ;
     rdfs:subClassOf dao:Technology .
 
 dao:SoftwareBillOfMaterials a owl:Class ;
     rdfs:label "Software Bill Of Materials" ;
+    rdfs:comment "This class represents a software bill of materials." ;
     rdfs:subClassOf [ a owl:Class ;
             owl:intersectionOf ( dao:Documentation devopssw:File ) ] .
 
 dao:SoftwareFeature a owl:Class ;
-    rdfs:label "Software Feature" .
+    rdfs:label "Software Feature" ;
+    rdfs:comment "This class represents a software feature." .
 
 dao:SoftwareRequirement a owl:Class ;
     rdfs:label "Software Requirement" ;
+    rdfs:comment "This class represents a software requirement." ;
     rdfs:subClassOf dao:Requirement .
 
 dao:SoftwareType a owl:Class ;
-    rdfs:label "Software Type" .
+    rdfs:label "Software Type" ;
+    rdfs:comment "This class represents a software type." .
 
 dao:hasDocumentation a owl:ObjectProperty ;
     rdfs:label "has documentation" ;
+    rdfs:comment "This property links a thing to documentation." ;
     rdfs:domain owl:Thing ;
     rdfs:range dao:Documentation .
 
 dpv:RiskLevel a owl:Class ;
-    rdfs:label "Risk Level" .
+    rdfs:label "Risk Level" ;
+    skos:scopeNote "In the context of the DAOnt ontology, this class is used to represent a risk level." .
+
+dcterms:MediaTypeOrExtent a owl:Class ;
+    rdfs:label "Media Type Or Extent" ;
+    skos:scopeNote "In the context of the DAOnt ontology, this class is used to represent a media type or extent." .
+
+dcterms:Standard a owl:Class ;
+    rdfs:label "Standard" ;
+    skos:scopeNote "In the context of the DAOnt ontology, this class is used to represent a standard." .
 
 fabio:Algorithm a owl:Class ;
-    rdfs:label "Algorithm" .
+    rdfs:label "Algorithm" ;
+    skos:scopeNote "In the context of the DAOnt ontology, this class is used to represent an algorithm." .
 
 fabio:Ontology a owl:Class ;
-    rdfs:label "Ontology" .
+    rdfs:label "Ontology" ;
+    skos:scopeNote "In the context of the DAOnt ontology, this class is used to represent an ontology." .
 
 dao:Connector a owl:Class ;
     rdfs:label "Connector" ;
+    rdfs:comment "This class represents a connector." ;
     rdfs:subClassOf devopshw:HardwareItem .
 
 dao:CryptographicAlgorithm a owl:Class ;
     rdfs:label "Cryptographic Algorithm" ;
+    rdfs:comment "This class represents a cryptographic algorithm." ;
     rdfs:subClassOf fabio:Algorithm .
 
 dao:Driver a owl:Class ;
     rdfs:label "Driver" ;
+    rdfs:comment "This class represents a driver." ;
     rdfs:subClassOf devopssw:Software .
 
 dao:Firmware a owl:Class ;
     rdfs:label "Firmware" ;
+    rdfs:comment "This class represents firmware." ;
     rdfs:subClassOf devopssw:Software .
 
 dao:HardwareFeature a owl:Class ;
-    rdfs:label "Hardware Feature" .
+    rdfs:label "Hardware Feature" ;
+    rdfs:comment "This class represents a hardware feature." .
 
 dao:Port a owl:Class ;
     rdfs:label "Port" ;
+    rdfs:comment "This class represents a port." ;
     rdfs:subClassOf dao:PhysicalInterface .
 
 dao:Protocol a owl:Class ;
-    rdfs:label "Protocol" .
+    rdfs:label "Protocol" ;
+    rdfs:comment "This class represents a protocol." .
 
 dao:TechnologyVersion a owl:Class ;
-    rdfs:label "Technology Version" .
+    rdfs:label "Technology Version" ;
+    rdfs:comment "This class represents a technology version." .
 
 it6:Modality a owl:Class ;
-    rdfs:label "Modality" .
+    rdfs:label "Modality" ;
+    skos:scopeNote "In the context of the DAOnt ontology, this class is used to represent a modality." .
 
 dao:NetworkingInterface a owl:Class ;
     rdfs:label "Networking Interface" ;
+    rdfs:comment "This class represents a networking interface." ;
     rdfs:subClassOf dao:Interface .
 
 dao:RAM a owl:Class ;
     rdfs:label "R A M" ;
+    rdfs:comment "This class represents RAM." ;
     rdfs:subClassOf devopshw:HardwareItem .
 
 dao:RequirementType a owl:Class ;
-    rdfs:label "Requirement Type" .
+    rdfs:label "Requirement Type" ;
+    rdfs:comment "This class represents a requirement type." .
 
 dao:Technology a owl:Class ;
-    rdfs:label "Technology" .
+    rdfs:label "Technology" ;
+    rdfs:comment "This class represents a technology." .
 
 dao:CryptographicHardwareItem a owl:Class ;
     rdfs:label "Cryptographic Hardware Item" ;
+    rdfs:comment "This class represents a cryptographic hardware item." ;
     rdfs:subClassOf devopshw:HardwareItem .
+
+dao:DataRequirement a owl:Class ;
+    rdfs:label "Data Requirement" ;
+    rdfs:comment "This class represents a data requirement." ;
+    rdfs:subClassOf dao:Requirement .
 
 dao:Documentation a owl:Class ;
     rdfs:label "Documentation" ;
+    rdfs:comment "This class represents documentation." ;
     rdfs:subClassOf devopscore:Resource .
 
 dao:InterfaceTechnology a owl:Class ;
     rdfs:label "Interface Technology" ;
+    rdfs:comment "This class represents an interface technology." ;
     rdfs:subClassOf dao:Technology .
 
 dao:OntologyLanguage a owl:Class ;
-    rdfs:label "Ontology Language" .
+    rdfs:label "Ontology Language" ;
+    rdfs:comment "This class represents an ontology language." .
 
 dao:AIActRiskLevel a owl:Class ;
-    rdfs:label "A I Act Risk Level" .
+    rdfs:label "A I Act Risk Level" ;
+    rdfs:comment "This class represents an AI Act risk level." .
 
 dao:CPU a owl:Class ;
     rdfs:label "C P U" ;
+    rdfs:comment "This class represents a CPU." ;
     rdfs:subClassOf devopshw:HardwareItem .
 
 dao:NetworkingConfiguration a owl:Class ;
-    rdfs:label "Networking Configuration" .
+    rdfs:label "Networking Configuration" ;
+    rdfs:comment "This class represents a networking configuration." .
 
 sd:SoftwareVersion a owl:Class ;
-    rdfs:label "Software Version" .
+    rdfs:label "Software Version" ;
+    skos:scopeNote "In the context of the DAOnt ontology, this class is used to represent a software version." .
 
 dao:Interface a owl:Class ;
-    rdfs:label "Interface" .
+    rdfs:label "Interface" ;
+    rdfs:comment "This class represents an interface." .
 
 mls:Model a owl:Class ;
-    rdfs:label "Model" .
-
-dao:Requirement a owl:Class ;
-    rdfs:label "Requirement" .
+    rdfs:label "Model" ;
+    skos:scopeNote "In the context of the DAOnt ontology, this class is used to represent a model." .
 
 qudt:QuantityValue a owl:Class ;
-    rdfs:label "Quantity Value" .
+    rdfs:label "Quantity Value" ;
+    skos:scopeNote "In the context of the DAOnt ontology, this class is used to represent a quantity value." .
+
+dao:Requirement a owl:Class ;
+    rdfs:label "Requirement" ;
+    rdfs:comment "This class represents a requirement." .
 
 devopssw:Software a owl:Class ;
-    rdfs:label "Software" .
+    rdfs:label "Software" ;
+    skos:scopeNote "In the context of the DAOnt ontology, this class is used to represent software." .
 
 devopshw:HardwareItem a owl:Class ;
-    rdfs:label "Hardware Item" .
+    rdfs:label "Hardware Item" ;
+    skos:scopeNote "In the context of the DAOnt ontology, this class is used to represent a hardware item." .
 

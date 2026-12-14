@@ -56,6 +56,12 @@ This ontology has the following classes and properties.</span>
       <a href="#http://www.w3.org/ns/mls#Data" title="http://www.w3.org/ns/mls#Data">Data</a>
    </li>
    <li>
+      <a href="#DataRequirement" title="https://w3id.org/daont#DataRequirement">Data Requirement</a>
+   </li>
+   <li>
+      <a href="#http://www.w3.org/ns/dcat#DataService" title="http://www.w3.org/ns/dcat#DataService">Data Service</a>
+   </li>
+   <li>
       <a href="#http://www.w3.org/ns/dcat#Dataset" title="http://www.w3.org/ns/dcat#Dataset">Dataset</a>
    </li>
    <li>
@@ -92,6 +98,9 @@ This ontology has the following classes and properties.</span>
       <a href="#http://purl.org/dc/terms/Frequency" title="http://purl.org/dc/terms/Frequency">Frequency</a>
    </li>
    <li>
+      <a href="#GPU" title="https://w3id.org/daont#GPU">G P U</a>
+   </li>
+   <li>
       <a href="#HardwareFeature" title="https://w3id.org/daont#HardwareFeature">Hardware Feature</a>
    </li>
    <li>
@@ -112,6 +121,9 @@ This ontology has the following classes and properties.</span>
    </li>
    <li>
       <a href="#http://www.w3.org/ns/mls#HyperParameter" title="http://www.w3.org/ns/mls#HyperParameter">Hyper Parameter</a>
+   </li>
+   <li>
+      <a href="#InputDataRequirement" title="https://w3id.org/daont#InputDataRequirement">Input Data Requirement</a>
    </li>
    <li>
       <a href="#Interface" title="https://w3id.org/daont#Interface">Interface</a>
@@ -172,6 +184,9 @@ This ontology has the following classes and properties.</span>
       <a href="#OperatingSystem" title="https://w3id.org/daont#OperatingSystem">Operating System</a>
    </li>
    <li>
+      <a href="#OutputDataRequirement" title="https://w3id.org/daont#OutputDataRequirement">Output Data Requirement</a>
+   </li>
+   <li>
       <a href="#PQCAccelerator" title="https://w3id.org/daont#PQCAccelerator">P Q C Accelerator</a>
    </li>
    <li>
@@ -214,6 +229,9 @@ This ontology has the following classes and properties.</span>
    </li>
    <li>
       <a href="#http://w3id.org/devops-infra/core#Resource" title="http://w3id.org/devops-infra/core#Resource">Resource</a>
+   </li>
+   <li>
+      <a href="#http://www.w3.org/2000/01/rdf-schema#Resource" title="http://www.w3.org/2000/01/rdf-schema#Resource">Resource</a>
    </li>
    <li>
       <a href="#http://purl.org/dc/terms/RightsStatement" title="http://purl.org/dc/terms/RightsStatement">Rights Statement</a>
@@ -294,7 +312,16 @@ This ontology has the following classes and properties.</span>
       <a href="#http://purl.org/dc/terms/conformsTo" title="http://purl.org/dc/terms/conformsTo">conforms to</a>
    </li>
    <li>
+      <a href="#connectedToHardwareItem" title="https://w3id.org/daont#connectedToHardwareItem">connected to hardware item</a>
+   </li>
+   <li>
       <a href="#http://www.w3.org/ns/dcat#distribution" title="http://www.w3.org/ns/dcat#distribution">distribution</a>
+   </li>
+   <li>
+      <a href="#http://www.w3.org/ns/dcat#endpointDescription" title="http://www.w3.org/ns/dcat#endpointDescription">endpoint description</a>
+   </li>
+   <li>
+      <a href="#http://www.w3.org/ns/dcat#endpointURL" title="http://www.w3.org/ns/dcat#endpointURL">endpoint u r l</a>
    </li>
    <li>
       <a href="#exposesAPI" title="https://w3id.org/daont#exposesAPI">exposes a p i</a>
@@ -327,10 +354,19 @@ This ontology has the following classes and properties.</span>
       <a href="#hasDriver" title="https://w3id.org/daont#hasDriver">has driver</a>
    </li>
    <li>
+      <a href="#hasDriverVersion" title="https://w3id.org/daont#hasDriverVersion">has driver version</a>
+   </li>
+   <li>
       <a href="#hasFirmware" title="https://w3id.org/daont#hasFirmware">has firmware</a>
    </li>
    <li>
       <a href="#hasFirmwareVersion" title="https://w3id.org/daont#hasFirmwareVersion">has firmware version</a>
+   </li>
+   <li>
+      <a href="#hasGPU" title="https://w3id.org/daont#hasGPU">has g p u</a>
+   </li>
+   <li>
+      <a href="#hasHardwareItem" title="https://w3id.org/daont#hasHardwareItem">has hardware item</a>
    </li>
    <li>
       <a href="#hasHardwareModel" title="https://w3id.org/daont#hasHardwareModel">has hardware model</a>
@@ -365,7 +401,14 @@ This ontology has the following classes and properties.</span>
       <a href="#http://www.w3.org/ns/mls#hasOutput" title="http://www.w3.org/ns/mls#hasOutput">has output</a>
    </li>
    <li>
+      <a href="#hasOutputMediaTypeOrExtent"
+         title="https://w3id.org/daont#hasOutputMediaTypeOrExtent">has output media type or extent</a>
+   </li>
+   <li>
       <a href="#http://data.europa.eu/it6/hasOutputModality" title="http://data.europa.eu/it6/hasOutputModality">has output modality</a>
+   </li>
+   <li>
+      <a href="#hasOutputStandard" title="https://w3id.org/daont#hasOutputStandard">has output standard</a>
    </li>
    <li>
       <a href="#hasRAM" title="https://w3id.org/daont#hasRAM">has r a m</a>
@@ -412,7 +455,8 @@ This ontology has the following classes and properties.</span>
       <a href="#isTechnologyVersionOf" title="https://w3id.org/daont#isTechnologyVersionOf">is technology version of</a>
    </li>
    <li>
-      <a href="#isTypicallyConfiguredWith" title="https://w3id.org/daont#isTypicallyConfiguredWith">is typically configured with</a>
+      <a href="#isTypicallyConfiguredWith"
+         title="https://w3id.org/daont#isTypicallyConfiguredWith">is typically configured with</a>
    </li>
    <li>
       <a href="#isWrittenInProgrammingLanguage"
@@ -440,7 +484,14 @@ This ontology has the following classes and properties.</span>
       <a href="#requiredHardware" title="https://w3id.org/daont#requiredHardware">required hardware</a>
    </li>
    <li>
+      <a href="#requiredMediaTypeOrExtent"
+         title="https://w3id.org/daont#requiredMediaTypeOrExtent">required media type or extent</a>
+   </li>
+   <li>
       <a href="#requiredSoftware" title="https://w3id.org/daont#requiredSoftware">required software</a>
+   </li>
+   <li>
+      <a href="#requiredStandard" title="https://w3id.org/daont#requiredStandard">required standard</a>
    </li>
    <li>
       <a href="#http://purl.org/dc/terms/requires" title="http://purl.org/dc/terms/requires">requires</a>
@@ -536,6 +587,9 @@ This ontology has the following classes and properties.</span>
    </li>
    <li>
       <a href="#numberOfLanes" title="https://w3id.org/daont#numberOfLanes">number of lanes</a>
+   </li>
+   <li>
+      <a href="#openSource" title="https://w3id.org/daont#openSource">open source</a>
    </li>
    <li>
       <a href="#http://data.europa.eu/it6/size" title="http://data.europa.eu/it6/size">size</a>

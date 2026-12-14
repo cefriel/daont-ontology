@@ -17,7 +17,7 @@
 
 
 <!-- SCHEMA.ORG METADATA -->
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","url":"https://w3id.org/daont#","image":"http://vowl.visualdataweb.org/webvowl/#iri=https://w3id.org/daont#","name":"Digital Assets Ontology (DAOnt)", "headline":"Document describing the ontology https://w3id.org/daont#", "dateReleased":"Fri Mar 27 12:01:11 CET 2026", "dateModified":"2026-03-27", "version":"0.0.1", "license":"https://creativecommons.org/licenses/by/4.0/", "author":[{"@type":"Person","name":"https://orcid.org/0000-0003-1427-3723","url":"https://orcid.org/0000-0003-1427-3723"}], "contributor":[{"@type":"Person","name":"https://orcid.org/0000-0003-1948-807X","url":"https://orcid.org/0000-0003-1948-807X"},{"@type":"Person","name":"https://orcid.org/0000-0003-3139-3049","url":"https://orcid.org/0000-0003-3139-3049"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","url":"https://w3id.org/daont#","image":"http://vowl.visualdataweb.org/webvowl/#iri=https://w3id.org/daont#","name":"Digital Assets Ontology (DAOnt)", "headline":"Document describing the ontology https://w3id.org/daont#", "dateReleased":"Mon Dec 14 12:56:42 CET 2026", "dateModified":"2026-11-06", "version":"1.0.0", "license":"https://creativecommons.org/licenses/by/4.0/", "author":[{"@type":"Person","name":"https://orcid.org/0000-0003-1427-3723","url":"https://orcid.org/0000-0003-1427-3723"}], "contributor":[{"@type":"Person","name":"https://orcid.org/0000-0003-1948-807X","url":"https://orcid.org/0000-0003-1948-807X"},{"@type":"Person","name":"https://orcid.org/0000-0003-3139-3049","url":"https://orcid.org/0000-0003-3139-3049"}]}</script>
 
 <script src="resources/jquery.js"></script> 
 <script src="resources/marked.min.js"></script> 
@@ -60,6 +60,7 @@ function loadTOC(){
       $("#overview").load("sections/overview-en.html"); 
       $("#description").load("sections/description-en.html"); 
       $("#references").load("sections/references-en.html"); 
+      $("#changelog").load("sections/changelog-en.html"); 
       $("#crossref").load("sections/crossref-en.html", null, loadHash); 
     });
     </script> 
@@ -73,13 +74,15 @@ function loadTOC(){
 
 
 <dl>
-<dt>Modified on: 2026-03-27</dt>
+<dt>Modified on: 2026-11-06</dt>
 <dt>This version:</dt>
+<dd><a href="https://w3id.org/daont/1.0.0">https://w3id.org/daont/1.0.0</a></dd>
+<dt>Previous version:</dt>
 <dd><a href="https://w3id.org/daont/0.0.1">https://w3id.org/daont/0.0.1</a></dd>
 <dt>Revision:</dt>
-<dd>0.0.1</dd>
+<dd>1.0.0</dd>
 <dt>Issued on:</dt>
-<dd>2025-10-27</dd>
+<dd>2026-11-06</dd>
 <dt>Authors:</dt>
 <dd><a href="https://orcid.org/0000-0003-1427-3723">https://orcid.org/0000-0003-1427-3723</a></dd>
 
@@ -100,13 +103,14 @@ function loadTOC(){
 </div>
 <div class="status">
 <div>
-<span>Draft Ontology</span>
+<span>Published Ontology</span>
 </div>
 </div>     <div id="abstract"></div>
 <div id="toc"></div>     <div id="overview"></div>
      <div id="description"></div>
      <div id="crossref"></div>
      <div id="references"></div>
+     <div id="changelog"></div>
 <div id="acknowledgments">
 <h2 id="ack" class="list">Acknowledgments <span class="backlink"> back to <a href="#toc">ToC</a></span></h2>
 <p>
