@@ -13,10 +13,12 @@ The Digital Assets Ontology (DAOnt) addresses the digital assets domain, that is
 For designing the ontology, we adopted the [Linked Open Terms (LOT) methodology](https://zenodo.org/records/2539305).
 
 ## Content of the repository
-TBD
+The RDF files describing the different versions of the ontology can be found in the folder `daont`.
+
+The Widoco tool is used to automatise the ontology publication through the `run-onto.sh` script as described in the template repo https://github.com/cefriel/ontology-template.
 
 ## Acknowledgements
-TBD
+This work is partially supported by the SMARTY project, co-funded by the European Commission (Grant id 101140087).
 
 ## License
 
